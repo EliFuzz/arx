@@ -1,3 +1,4 @@
 mod api;
 
-pub use api::{AhoMatch, build, find_all, stream_replace_all};
+pub use aho_corasick::{AhoCorasick, AhoCorasickKind, MatchKind, StartKind};
+pub use api::{AhoMatch, build, find_all, find_exact, stream_replace_all};

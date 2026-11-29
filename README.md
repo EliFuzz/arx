@@ -9,3 +9,4 @@
 
 - `loc`: count lines in a file
 - `provider`: AI provider's hooks
+- `spell_checker`: spell checker for code and text
