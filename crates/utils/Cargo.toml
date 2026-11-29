@@ -9,8 +9,10 @@ workspace = true
 [features]
 default = []
 utils-io = ["dep:utils-io"]
+utils-matcher = ["dep:utils-matcher"]
 utils-module = ["dep:utils-module"]
 
 [dependencies]
 utils-io = { path = "io", optional = true }
+utils-matcher = { path = "matcher", optional = true }
 utils-module = { path = "module", optional = true }

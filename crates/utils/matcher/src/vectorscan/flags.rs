@@ -1,0 +1,11 @@
+pub const CASELESS: u32 = 1;
+pub const DOTALL: u32 = 2;
+pub const MULTILINE: u32 = 4;
+pub const SINGLEMATCH: u32 = 8;
+pub const ALLOWEMPTY: u32 = 16;
+pub const UTF8: u32 = 32;
+pub const UCP: u32 = 64;
+pub const PREFILTER: u32 = 128;
+pub const SOM_LEFTMOST: u32 = 256;
+pub const COMBINATION: u32 = 512;
+pub const QUIET: u32 = 1024;
