@@ -14,5 +14,9 @@ pub(crate) async fn sandbox_exec(
     #[cfg(target_os = "linux")]
     return crate::os::linux::sandbox_exec_linux(config, cwd, command).await;
 
-    Err(anyhow::anyhow!("sandbox execution is unsupported on this OS"))
+    #[cfg(target_os = "windows")]
+    {
+        let _ = (config, cwd, command);
+        return Err(anyhow::anyhow!("sandbox execution is unsupported on this OS"));
+    }
 }

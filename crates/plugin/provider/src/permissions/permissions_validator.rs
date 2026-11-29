@@ -115,10 +115,9 @@ fn home_dir() -> Option<PathBuf> {
 #[cfg(target_os = "windows")]
 fn home_dir() -> Option<PathBuf> {
     var_os("USERPROFILE").filter(|h| !h.is_empty()).map(PathBuf::from).or_else(|| {
-        let drive = var_os("HOMEDRIVE").filter(|h| !h.is_empty())?;
+        let mut drive = var_os("HOMEDRIVE").filter(|h| !h.is_empty())?;
         let path = var_os("HOMEPATH").filter(|h| !h.is_empty())?;
-        let mut joined = std::ffi::OsString::from(drive);
-        joined.push(path);
-        Some(PathBuf::from(joined))
+        drive.push(path);
+        Some(PathBuf::from(drive))
     })
 }

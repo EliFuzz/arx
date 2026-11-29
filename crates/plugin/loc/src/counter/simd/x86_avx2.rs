@@ -15,7 +15,7 @@ const MASK: [u8; 64] = tail_mask::<64, 32>();
 
 #[target_feature(enable = "avx2")]
 unsafe fn mm256_from_offset(slice: &[u8], offset: usize) -> __m256i {
-    _mm256_loadu_si256(slice.as_ptr().add(offset) as *const _)
+    unsafe { _mm256_loadu_si256(slice.as_ptr().add(offset).cast()) }
 }
 
 #[target_feature(enable = "avx2")]
@@ -36,11 +36,11 @@ pub(in crate::counter) unsafe fn chunk_count(haystack: &[u8], needle: u8) -> usi
             width: 32,
             mask: &MASK,
             splat: |needle| unsafe { _mm256_set1_epu8(needle) },
-            zero: || unsafe { _mm256_setzero_si256() },
+            zero: || _mm256_setzero_si256(),
             load: |slice: &[u8], offset| unsafe { mm256_from_offset(slice, offset) },
-            equal: |left, right| unsafe { _mm256_cmpeq_epi8(left, right) },
-            subtract: |left, right| unsafe { _mm256_sub_epi8(left, right) },
-            bitand: |left, right| unsafe { _mm256_and_si256(left, right) },
+            equal: |left, right| _mm256_cmpeq_epi8(left, right),
+            subtract: |left, right| _mm256_sub_epi8(left, right),
+            bitand: |left, right| _mm256_and_si256(left, right),
             sum: |values| unsafe { sum(values) },
         },
     )

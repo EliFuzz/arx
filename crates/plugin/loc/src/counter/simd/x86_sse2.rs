@@ -21,7 +21,7 @@ unsafe fn _mm_set1_epu8(a: u8) -> __m128i {
 
 #[target_feature(enable = "sse2")]
 unsafe fn mm_from_offset(slice: &[u8], offset: usize) -> __m128i {
-    _mm_loadu_si128(slice.as_ptr().offset(offset as isize) as *const _)
+    unsafe { _mm_loadu_si128(slice.as_ptr().add(offset).cast()) }
 }
 
 #[target_feature(enable = "sse2")]
@@ -39,11 +39,11 @@ pub(in crate::counter) unsafe fn chunk_count(haystack: &[u8], needle: u8) -> usi
             width: 16,
             mask: &MASK,
             splat: |needle| unsafe { _mm_set1_epu8(needle) },
-            zero: || unsafe { _mm_setzero_si128() },
+            zero: || _mm_setzero_si128(),
             load: |slice: &[u8], offset| unsafe { mm_from_offset(slice, offset) },
-            equal: |left, right| unsafe { _mm_cmpeq_epi8(left, right) },
-            subtract: |left, right| unsafe { _mm_sub_epi8(left, right) },
-            bitand: |left, right| unsafe { _mm_and_si128(left, right) },
+            equal: |left, right| _mm_cmpeq_epi8(left, right),
+            subtract: |left, right| _mm_sub_epi8(left, right),
+            bitand: |left, right| _mm_and_si128(left, right),
             sum: |values| unsafe { sum(values) },
         },
     )
