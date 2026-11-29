@@ -1,0 +1,16 @@
+# Artifacts
+target
+build
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AI Slop
+AGENTS.md
+CLAUDE.md
+CODEX.md
+.agents
+.claude
+.codex
+.cursor
