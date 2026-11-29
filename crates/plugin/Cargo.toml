@@ -9,6 +9,8 @@ workspace = true
 [features]
 default = []
 plugin-loc = ["dep:plugin-loc"]
+plugin-provider = ["dep:plugin-provider"]
 
 [dependencies]
 plugin-loc = { path = "loc", optional = true }
+plugin-provider = { path = "provider", optional = true }
