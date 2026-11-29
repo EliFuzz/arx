@@ -1,5 +1,5 @@
 use crate::config::FilesystemConfigItem;
-use crate::os::unix::fs::normalize_paths_with_boundary;
+use crate::os::unix::fs::path::normalize_paths_with_boundary;
 use std::path::Path;
 
 pub(in crate::os::macos::fs) async fn normalize_paths(

@@ -2,7 +2,7 @@ use crate::config::NetworkConfigItem;
 use crate::config::NetworkProtocol::{Http, MachLookup, Socket, UnixSocket};
 use crate::os::macos::net::proxy::net::{canonical_host, dial, local_host, resolve};
 use crate::os::macos::utils::escape;
-use crate::os::unix::fs::resolve_path;
+use crate::os::unix::fs::path::resolve_path;
 use anyhow::{Context, Result, bail};
 use hyper::Uri;
 use hyper::http::uri::Authority;

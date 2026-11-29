@@ -46,7 +46,7 @@ pub(in crate::os::linux) async fn bwrap_exec(
     let mut process = build_command(args, cwd, environment);
     apply_preserved_fds(&mut process, preserved_files);
 
-    let mut child = process.spawn().context("failed to spawn bwrap")?;
+    let child = process.spawn().context("failed to spawn bwrap")?;
     let pid = child.id().map(|id| id as i32).unwrap_or(0);
     BWRAP_CHILD_PID.store(pid, Ordering::SeqCst);
     install_signal_forwarders();
