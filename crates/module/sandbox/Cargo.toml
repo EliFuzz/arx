@@ -1,0 +1,61 @@
+[package]
+name = "module-sandbox"
+version = "0.1.0"
+edition = "2024"
+
+[lints]
+workspace = true
+
+[features]
+default = []
+
+[dependencies]
+anyhow = { version = "1.0.104" }
+getrandom = { version = "0.4.3" }
+tokio = { version = "1.53.1", features = [
+  "fs",
+  "io-util",
+  "macros",
+  "net",
+  "process",
+  "rt-multi-thread",
+  "sync",
+  "time",
+] }
+
+# Crypto
+bytes = { version = "1.12.1" }
+rcgen = { version = "0.14.8", features = ["pem", "x509-parser"] }
+base64 = { version = "0.23.0" }
+subtle = { version = "2.6.1", default-features = false }
+
+# Network
+http-body-util = { version = "0.1.4" }
+http-mitm-proxy = { version = "0.18.0", default-features = false }
+hyper = { version = "1.11.0", features = ["http1", "http2", "server"] }
+hyper-rustls = { version = "0.27.9", features = [
+  "http1",
+  "http2",
+  "rustls-native-certs",
+] }
+hyper-util = { version = "0.1.20", features = [
+  "client-legacy",
+  "http1",
+  "http2",
+  "server-auto",
+  "tokio",
+] }
+fast-socks5 = { version = "1.0.0" }
+tower-service = { version = "0.3.3" }
+
+# JSON
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = { version = "1.0.151" }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+utils-io = { path = "../../utils/io" }
+seccompiler = { version = "0.5.0" }
+libc = { version = "0.2.172" }
+
+[dev-dependencies]
+tempfile = "3.27.0"
