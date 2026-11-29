@@ -282,6 +282,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "rustversion"
+version = "1.0.23"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f"
+
+[[package]]
 name = "same-file"
 version = "1.0.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -407,6 +413,7 @@ name = "utils"
 version = "0.1.0"
 dependencies = [
  "utils-io",
+ "utils-module",
 ]
 
 [[package]]
@@ -418,6 +425,13 @@ dependencies = [
  "phf",
  "tempfile",
  "tokio",
+]
+
+[[package]]
+name = "utils-module"
+version = "0.1.0"
+dependencies = [
+ "rustversion",
 ]
 
 [[package]]
