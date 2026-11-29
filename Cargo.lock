@@ -12,3 +12,7 @@ dependencies = [
 [[package]]
 name = "plugin-loc"
 version = "0.1.0"
+
+[[package]]
+name = "utils"
+version = "0.1.0"
