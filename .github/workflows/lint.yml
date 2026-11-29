@@ -22,6 +22,8 @@ jobs:
           - os: windows-latest
             shell: msys2 {0}
             toolchain: stable-x86_64-pc-windows-gnu
+    env:
+      CMAKE_GENERATOR: Ninja
     defaults:
       run:
         shell: ${{ matrix.shell }}
@@ -35,7 +37,7 @@ jobs:
 
       - name: Install dependencies (Linux)
         if: runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y build-essential cmake ragel pkg-config libboost-dev
+        run: sudo apt-get update && sudo apt-get install -y build-essential cmake ninja-build ragel pkg-config libboost-dev
 
       - name: Install dependencies (Windows)
         if: runner.os == 'Windows'
@@ -59,9 +61,7 @@ jobs:
       - name: Configure native toolchain (Windows)
         if: runner.os == 'Windows'
         shell: bash
-        run: |
-          echo "CMAKE_GENERATOR=Ninja" >> "$GITHUB_ENV"
-          echo "LIBCLANG_PATH=${{ steps.msys2.outputs.msys2-location }}\\mingw64\\bin" >> "$GITHUB_ENV"
+        run: echo "LIBCLANG_PATH=${{ steps.msys2.outputs.msys2-location }}\\mingw64\\bin" >> "$GITHUB_ENV"
 
       - uses: dtolnay/rust-toolchain@master
         with:
