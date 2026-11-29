@@ -8,3 +8,7 @@ workspace = true
 
 [features]
 default = []
+utils-io = ["dep:utils-io"]
+
+[dependencies]
+utils-io = { path = "io", optional = true }
