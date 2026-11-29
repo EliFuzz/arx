@@ -1,10 +1,9 @@
+use crate::counter::simd::vector_chunk_count::{
+    FourVectorChunkCount, count_four_vector_chunks, tail_mask,
+};
 use core::arch::aarch64::{
     uint8x16_t, uint8x16x4_t, vaddlvq_u8, vandq_u8, vceqq_u8, vdupq_n_u8, vld1q_u8, vld1q_u8_x4,
     vsubq_u8,
-};
-
-use crate::counter::simd::vector_chunk_count::{
-    FourVectorChunkCount, count_four_vector_chunks, tail_mask,
 };
 
 const MASK: [u8; 32] = tail_mask::<32, 16>();
@@ -35,7 +34,7 @@ unsafe fn sum4(u1: uint8x16_t, u2: uint8x16_t, u3: uint8x16_t, u4: uint8x16_t) -
 }
 
 #[target_feature(enable = "neon")]
-pub unsafe fn chunk_count(haystack: &[u8], needle: u8) -> usize {
+pub(in crate::counter) unsafe fn chunk_count(haystack: &[u8], needle: u8) -> usize {
     unsafe {
         count_four_vector_chunks(
             haystack,

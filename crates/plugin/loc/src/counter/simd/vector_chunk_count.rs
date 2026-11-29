@@ -1,4 +1,5 @@
-pub const fn tail_mask<const LEN: usize, const START: usize>() -> [u8; LEN] {
+pub(in crate::counter::simd) const fn tail_mask<const LEN: usize, const START: usize>() -> [u8; LEN]
+{
     let mut mask = [0; LEN];
     let mut index = START;
 
@@ -11,21 +12,39 @@ pub const fn tail_mask<const LEN: usize, const START: usize>() -> [u8; LEN] {
 }
 
 #[cfg(all(feature = "runtime-dispatch-simd", any(target_arch = "x86", target_arch = "x86_64")))]
-pub struct SingleVectorChunkCount<'mask, Splat, Zero, Load, Equal, Subtract, BitAnd, Sum> {
-    pub width: usize,
-    pub mask: &'mask [u8],
-    pub splat: Splat,
-    pub zero: Zero,
-    pub load: Load,
-    pub equal: Equal,
-    pub subtract: Subtract,
-    pub bitand: BitAnd,
-    pub sum: Sum,
+pub(in crate::counter::simd) struct SingleVectorChunkCount<
+    'mask,
+    Splat,
+    Zero,
+    Load,
+    Equal,
+    Subtract,
+    BitAnd,
+    Sum,
+> {
+    pub(in crate::counter::simd) width: usize,
+    pub(in crate::counter::simd) mask: &'mask [u8],
+    pub(in crate::counter::simd) splat: Splat,
+    pub(in crate::counter::simd) zero: Zero,
+    pub(in crate::counter::simd) load: Load,
+    pub(in crate::counter::simd) equal: Equal,
+    pub(in crate::counter::simd) subtract: Subtract,
+    pub(in crate::counter::simd) bitand: BitAnd,
+    pub(in crate::counter::simd) sum: Sum,
 }
 
 #[inline(always)]
 #[cfg(all(feature = "runtime-dispatch-simd", any(target_arch = "x86", target_arch = "x86_64")))]
-pub fn count_single_vector_chunks<Vector, Splat, Zero, Load, Equal, Subtract, BitAnd, Sum>(
+pub(in crate::counter::simd) fn count_single_vector_chunks<
+    Vector,
+    Splat,
+    Zero,
+    Load,
+    Equal,
+    Subtract,
+    BitAnd,
+    Sum,
+>(
     haystack: &[u8],
     needle: u8,
     mut ops: SingleVectorChunkCount<'_, Splat, Zero, Load, Equal, Subtract, BitAnd, Sum>,
@@ -83,7 +102,8 @@ where
     count + (ops.sum)(counts)
 }
 
-pub struct FourVectorChunkCount<
+#[cfg(any(all(target_arch = "aarch64", target_endian = "little"), target_arch = "wasm32"))]
+pub(in crate::counter::simd) struct FourVectorChunkCount<
     'mask,
     Splat,
     Zero,
@@ -95,21 +115,21 @@ pub struct FourVectorChunkCount<
     Sum,
     SumFour,
 > {
-    pub mask: &'mask [u8],
-    pub splat: Splat,
-    pub zero: Zero,
-    pub load: Load,
-    pub load_four: LoadFour,
-    pub equal: Equal,
-    pub subtract: Subtract,
-    pub bitand: BitAnd,
-    pub sum: Sum,
-    pub sum_four: SumFour,
+    pub(in crate::counter::simd) mask: &'mask [u8],
+    pub(in crate::counter::simd) splat: Splat,
+    pub(in crate::counter::simd) zero: Zero,
+    pub(in crate::counter::simd) load: Load,
+    pub(in crate::counter::simd) load_four: LoadFour,
+    pub(in crate::counter::simd) equal: Equal,
+    pub(in crate::counter::simd) subtract: Subtract,
+    pub(in crate::counter::simd) bitand: BitAnd,
+    pub(in crate::counter::simd) sum: Sum,
+    pub(in crate::counter::simd) sum_four: SumFour,
 }
 
 #[inline(always)]
 #[cfg(any(all(target_arch = "aarch64", target_endian = "little"), target_arch = "wasm32"))]
-pub fn count_four_vector_chunks<
+pub(in crate::counter::simd) fn count_four_vector_chunks<
     Vector,
     Splat,
     Zero,

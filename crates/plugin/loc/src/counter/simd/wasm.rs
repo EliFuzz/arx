@@ -54,7 +54,7 @@ unsafe fn sum4(u1: v128, u2: v128, u3: v128, u4: v128) -> usize {
 }
 
 #[target_feature(enable = "simd128")]
-pub unsafe fn chunk_count(haystack: &[u8], needle: u8) -> usize {
+pub(in crate::counter) unsafe fn chunk_count(haystack: &[u8], needle: u8) -> usize {
     count_four_vector_chunks(
         haystack,
         needle,

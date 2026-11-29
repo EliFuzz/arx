@@ -1,6 +1,6 @@
 use core::{mem, ptr};
 
-pub fn count(haystack: &[u8], needle: u8) -> usize {
+pub(in crate::counter) fn count(haystack: &[u8], needle: u8) -> usize {
     if haystack.len() >= 32 {
         #[cfg(all(feature = "runtime-dispatch-simd", target_arch = "x86_64"))]
         {
