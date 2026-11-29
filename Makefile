@@ -17,10 +17,6 @@ lint: vectorscan
 	cargo fmt --all
 	BINDGEN_EXTRA_CLANG_ARGS="$(BINDGEN_EXTRA_CLANG_ARGS)" cargo clippy --fix $(CARGO_WORKSPACE_ARGS) --all-targets --allow-dirty --allow-staged -- -D warnings
 
-.PHONY: test
-test: vectorscan
-	BINDGEN_EXTRA_CLANG_ARGS="$(BINDGEN_EXTRA_CLANG_ARGS)" cargo test $(CARGO_WORKSPACE_ARGS) --all-targets
-
 .PHONY: clean
 clean:
 	@$(MAKE) -C $(MATCHER_DIR) clean
