@@ -168,7 +168,7 @@ where
 
         if captured.slice_len() < 90
             && padding_len == 0
-            && captured.as_bstr().iter().all(|c| ![b'/', b'+'].contains(c))
+            && captured.as_bstr().iter().all(|c| !b"/+".contains(c))
         {
             return {
                 let _: () = ParserError::from_input(input);

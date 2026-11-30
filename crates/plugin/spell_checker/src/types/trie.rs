@@ -42,11 +42,7 @@ impl<V> Trie<V> {
                     } else {
                         return None;
                     };
-                    if let Some(next) = n[index as usize].as_ref() {
-                        child = next;
-                    } else {
-                        return None;
-                    }
+                    child = n[index as usize].as_ref()?;
                 }
                 TrieChild::Flat(t) => {
                     let remaining = &word[i..];
