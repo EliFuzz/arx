@@ -1,0 +1,5 @@
+AZURE_APP_CONFIGURATION_CONNECTION_STRING	Azure App Configuration Connection String	(?i)https://[a-z0-9-]+\.azconfig\.io
+AZURE_CONTAINER_REGISTRY_PASSWORD	Azure Container Registry Password	[A-Za-z0-9+/]{42}\+(?i:acr)[A-Za-z0-9]{6}
+AZURE_AD_CLIENT_SECRET	Azure AD Client Secret (Microsoft Entra ID)	[a-zA-Z0-9_~.]{3}\dQ~[a-zA-Z0-9_~.-]{31,34}
+AZURE_SERVICEBUS_CONNECTION_STRING	Azure Service Bus Connection String	(?i)(Endpoint=sb://[a-z0-9-]+\.servicebus\.windows\.net/;SharedAccessKeyName=[^;=\s'"]{1,128};SharedAccessKey=[A-Za-z0-9+/]{32,100}={0,2}(?:;EntityPath=[^;\s'"]{1,128})?)
+AZURE_CONNECTION_STRING	Azure Connection String	(?:(?i:accountname)|(?i:sharedaccesskeyname)|(?i:sharedsecretissuer))\s*=\s*([^;]{1,80})\s*;\s*.{0,10}\s*(?:(?i:accountkey)|(?i:sharedaccesskey)|(?i:sharedsecretvalue))\s*=\s*([^;]{1,100})(?:;|$)

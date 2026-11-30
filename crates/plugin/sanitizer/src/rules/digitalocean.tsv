@@ -1,0 +1,2 @@
+DIGITALOCEAN_API_KEY	DigitalOcean API Key	dop_v1_[abcdef0-9]{64}
+DIGITALOCEAN_REFRESH_TOKEN	DigitalOcean Refresh Token	(?i)dor_v1_[a-f0-9]{64}

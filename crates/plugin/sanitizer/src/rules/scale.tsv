@@ -1,0 +1,2 @@
+SCALE_API_KEY	Scale API Key	live_[0-9a-f]{32}
+SCALE_CALLBACK_AUTH_KEY	Scale Callback Auth Key	live_auth_[0-9a-f]{32}

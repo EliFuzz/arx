@@ -1,0 +1,1 @@
+MIRO_ACCESS_TOKEN	Miro Access Token	eyJtaXJv[A-Za-z0-9-]{10,64}_[A-Za-z0-9_-]{20,64}

@@ -1,0 +1,1 @@
+ELASTIC_CLOUD_API_KEY	Elastic Cloud Serverless API Key	essu_[A-Za-z0-9_\-]{60,200}={0,2}

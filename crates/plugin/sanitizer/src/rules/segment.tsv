@@ -1,0 +1,1 @@
+SEGMENT_PUBLIC_API_TOKEN	Segment Public API Token	sgp_[A-Za-z0-9]{64}

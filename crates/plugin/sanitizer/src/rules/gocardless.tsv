@@ -1,0 +1,1 @@
+GOCARDLESS_API_TOKEN	GoCardless API Token	(?i)live_(?i)[a-z0-9\-_=]{40}

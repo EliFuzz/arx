@@ -1,0 +1,1 @@
+SUMO_LOGIC_ACCESS_ID	Sumo Logic Access ID	(?i)(?-i:su)[a-zA-Z0-9]{12}

@@ -1,0 +1,2 @@
+PUBNUB_PUBLISH_KEY	PubNub Publish Key	(?i:pub-c-)[A-Za-z0-9]{8}(?:-[A-Za-z0-9]{4}){3}-[A-Za-z0-9]{12}
+PUBNUB_SUBSCRIPTION_KEY	PubNub Subscription Key	(?i:sub-c-)[A-Za-z0-9]{8}(?:-[A-Za-z0-9]{4}){3}-[A-Za-z0-9]{12}

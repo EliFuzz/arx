@@ -1,0 +1,3 @@
+NEW_RELIC_BROWSER_API_TOKEN	New Relic Browser API Token	(?i:nrjs-)[a-fA-F0-9]{19}
+NEW_RELIC_INSERT_KEY	New Relic Insert Key	(?i:nrii-)[a-zA-Z0-9-]{32}
+NEW_RELIC_USER_API_KEY	New Relic User Api Key	(?i)NRAK-[a-z0-9]{27}

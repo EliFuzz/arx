@@ -1,0 +1,1 @@
+MASTRA_MEMORY_GATEWAY_API_KEY	Mastra Memory Gateway API Key	msk_[A-Za-z0-9]{32}(?:[A-Za-z0-9]{16}){0,2}

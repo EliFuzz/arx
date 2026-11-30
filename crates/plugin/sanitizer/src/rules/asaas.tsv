@@ -1,0 +1,1 @@
+ASAAS_API_TOKEN	Asaas API Token	\$aact_(?:prod|hmlg)_[A-Za-z0-9_-]{20,100}

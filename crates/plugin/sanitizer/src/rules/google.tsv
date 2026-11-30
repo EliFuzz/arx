@@ -1,0 +1,4 @@
+GOOGLE_OAUTH_CLIENT_SECRET	Google OAuth Client Secret	(?i:gocspx-)[A-Za-z0-9_-]{28}
+GOOGLE_OAUTH_ACCESS_TOKEN	Google OAuth Access Token	(?i:ya29)\.[0-9A-Za-z_-]{20,1024}
+GOOGLE_OAUTH_CREDENTIALS	Google OAuth Credentials	[0-9]+-[A-Za-z0-9_]{32}\.(?i:apps)\.(?i:googleusercontent)\.(?i:com)
+GOOGLE_GEMINI_API_KEY	Google Gemini API Key	(?i:aizasy)[A-Za-z0-9_-]{33}

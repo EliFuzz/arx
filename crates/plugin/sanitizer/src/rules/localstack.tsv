@@ -1,0 +1,1 @@
+LOCALSTACK_SIMULATED_AWS_ACCESS_KEY	LocalStack Simulated AWS Access Key	(?:LSIA|LKIA)[A-Z0-9]{16,}

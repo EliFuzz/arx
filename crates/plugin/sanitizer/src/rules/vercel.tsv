@@ -1,0 +1,5 @@
+VERCEL_PERSONAL_ACCESS_TOKEN	Vercel Personal Access Token (vcp_)	(?i)vcp_[A-Za-z0-9_-]{56}
+VERCEL_INTEGRATION_TOKEN	Vercel Integration Token (vci_)	(?i)vci_[A-Za-z0-9_-]{56}
+VERCEL_APP_ACCESS_TOKEN	Vercel App Access Token (vca_)	(?i)vca_[A-Za-z0-9_-]{56}
+VERCEL_APP_REFRESH_TOKEN	Vercel App Refresh Token (vcr_)	(?i)vcr_[A-Za-z0-9_-]{56}
+VERCEL_AI_GATEWAY_API_KEY	Vercel AI Gateway API Key (vck_)	(?i)vck_[A-Za-z0-9_-]{56}

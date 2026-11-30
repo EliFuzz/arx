@@ -1,0 +1,1 @@
+PHPMAILER_CREDENTIALS	Phpmailer Credentials	\$mail->Host\s*=\s*'([^'\n]{5,})';\s*(?://.*)?(?:\s*.*\s*){0,3}\$mail->Username\s*=\s*'([^'\n]{5,})';\s*(?://.*)?(?:\s*.*\s*){0,3}\$mail->Password\s*=\s*'([^'"\s]{5,})

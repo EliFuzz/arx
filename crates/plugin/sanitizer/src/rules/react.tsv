@@ -1,0 +1,2 @@
+REACT_APP_USERNAME	React App Username	(?i:react_app)(?:_[A-Za-z0-9]+)*_(?i:user)(?:(?i:name))?\s*=\s*['"]?([^\s'"$]{3,})
+REACT_APP_PASSWORD	React App Password	(?i:react_app)(?:_[A-Za-z0-9]+)*_(?i:pass)(?:(?i:word))?\s*=\s*['"]?([^\s'"$]{6,})

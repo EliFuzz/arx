@@ -1,0 +1,2 @@
+NYLAS_API_URI	Nylas API URI	(?i:https)://(?i:api)\.(?:(?i:us)|(?i:eu))\.(?i:nylas)\.(?i:com)
+NYLAS_API_KEY	Nylas API Key	nyk_[A-Za-z0-9]{67}

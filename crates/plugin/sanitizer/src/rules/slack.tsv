@@ -1,0 +1,11 @@
+SLACK_SESSION_COOKIE	Slack Session Cookie	xoxd-[A-Za-z0-9_\/\\+-]{100,}={0,2}
+SLACK_APP_TOKEN	Slack App Token	xapp-\d{1,10}-[A-Za-z0-9]{11}-[0-9]{13}-[a-fA-F0-9]{64}
+SLACK_TOKEN	Slack Token	xoxb-[0-9]{10,13}-[0-9]{10,13}[a-zA-Z0-9-]*
+SLACK_TOKEN	Slack Token	xoxe\.xoxp-\d{1,10}-[a-zA-Z0-9]{166}
+SLACK_TOKEN	Slack Token	xoxe-\d{1,10}-[a-zA-Z0-9]{147}
+SLACK_TOKEN	Slack Token	xoxb-[0-9]{8,14}-[a-zA-Z0-9]{18,26}
+SLACK_TOKEN	Slack Token	xox[os]-\d+-\d+-\d+-[a-fA-F\d]+
+SLACK_TOKEN	Slack Token	xox[ar]-(?:\d-)?[0-9a-zA-Z]{8,48}
+SLACK_TOKEN	Slack Token	xoxc-\d{9,15}-\d{9,15}-\d{9,15}-[a-f0-9]{64}
+SLACK_TOKEN	Slack Token	xox[pe](?:-[0-9]{10,13}){3}-[a-zA-Z0-9-]{28,34}
+SLACK_WEBHOOK	Slack Webhook	(?:https?://)?hooks.slack.com/(?:services|workflows|triggers)/[A-Za-z0-9+/]{43,56}

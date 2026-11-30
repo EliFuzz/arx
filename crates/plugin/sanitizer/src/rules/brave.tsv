@@ -1,0 +1,1 @@
+BRAVE_SEARCH_API_KEY	Brave Search API Key	BSA[A-Za-z0-9_-]{24,40}

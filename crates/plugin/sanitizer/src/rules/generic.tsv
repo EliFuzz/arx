@@ -1,0 +1,4 @@
+WEAK_PASSWORD_PATTERN	Weak Password Pattern	(?i:blink)\d{3,6}|(?i:correcthorsebatterystaple)\d{0,6}|(?i:letmein)\d{1,6}|(?i:newpass)\d{1,6}|(?i:p)@(?i:ssw0rd)\d{0,6}|(?i:pa55word)\d{0,6}|(?i:pass4now)\d{0,6}|(?i:password)\d{1,6}|(?i:qwer)\d{4,6}|(?i:qwerty)\d{3,6}|(?i:trustno)\d{1,6}
+DOCKER_ROBOT_CREDENTIALS	Docker Robot Credentials (plaintext pair)	(?P<USER>[A-Za-z0-9._-]+\+[A-Za-z0-9._-]+):(?P<PASS>[A-Za-z0-9]{32,80})
+GENERIC_PASSWORD	Generic Password	(?i:password)(?:.|[\n\r]){0,16}?["']([^$<%@.,\s'"(){}&/\#\-][^\s'"(){}/]{4,})
+GENERIC_CREDENTIAL_URI	Generic Credential Uri	(?i)(?P<uri>(?P<scheme>https?|postgres(?:ql)?|mysql|mariadb|mongodb(?:\+srv)?|rediss?|amqps?|ldaps?|smtps?|ftps?|ssh)://(?P<username>[^:/@\s'"\x60]{0,128}):(?P<password>[^/@\s'"\x60]{1,256})@(?P<host>(?:\[[0-9a-f:.%]+\]|[a-z0-9][a-z0-9._-]{0,252}))(?::[0-9]{1,5})?(?:,(?:\[[0-9a-f:.%]+\]|[a-z0-9][a-z0-9._-]{0,252})(?::[0-9]{1,5})?)*(?:[/?][a-z0-9._~!$&(*+,;=:@%/?-]*)?)

@@ -1,0 +1,2 @@
+POLYMARKET_ADDRESS	Polymarket Address	0x[a-fA-F0-9]{40}
+POLYMARKET_PRIVATE_KEY	Polymarket Private Key	0x[a-fA-F0-9]{64}

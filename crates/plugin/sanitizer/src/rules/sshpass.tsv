@@ -1,0 +1,1 @@
+SSH_SCP_PASSWORD	Ssh Scp Password	(?i:sshpass)\s+-(?i:p)\s+['"]?([^\s"']{6,128})

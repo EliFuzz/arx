@@ -1,0 +1,1 @@
+FILEZILLA_STORED_PASSWORD	Filezilla Stored Password	<Pass>\s*([^<\r\n]{4,128})\s*</Pass>

@@ -1,0 +1,1 @@
+MERGIFY_APPLICATION_API_KEY	Mergify Application API Key	mergify_application_key_[A-Za-z0-9_-]{40,200}

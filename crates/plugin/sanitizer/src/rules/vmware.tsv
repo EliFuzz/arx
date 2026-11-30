@@ -1,0 +1,1 @@
+CREDENTIALS_IN_CONNECT_VISERVER_INVOCATION	Credentials In Connect Viserver Invocation	(?i:connect-viserver).{0,50}-(?i:user)\s+([^\s'"]{3,30})\s+.{0,50}-(?i:password)\s+([^\s'"]{3,30})

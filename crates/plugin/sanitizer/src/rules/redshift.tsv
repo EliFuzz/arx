@@ -1,0 +1,1 @@
+AMAZON_REDSHIFT_CONNECTION_URI	Amazon Redshift Connection Uri	(?i:redshift)://[^:@\s]{1,64}:([^@\s]{6,128})@[^\s/"']{4,128}

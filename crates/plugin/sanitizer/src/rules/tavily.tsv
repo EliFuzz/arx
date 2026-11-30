@@ -1,0 +1,1 @@
+TAVILY_API_KEY	Tavily API Key	tvly-[a-zA-Z0-9]{32}

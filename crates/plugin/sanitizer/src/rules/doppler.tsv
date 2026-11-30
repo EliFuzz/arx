@@ -1,0 +1,6 @@
+DOPPLER_CLI_TOKEN	Doppler CLI Token	dp\.ct\.[A-Za-z0-9]{40,44}
+DOPPLER_SERVICE_TOKEN	Doppler Service Token	(?i:dp)\.(?i:st)\.(?:[A-Za-z0-9\-_]{2,35}\.)?[A-Za-z0-9]{40,44}
+DOPPLER_SERVICE_ACCOUNT_TOKEN	Doppler Service Account Token	(?i:dp)\.(?i:sa)\.[A-Za-z0-9]{40,44}
+DOPPLER_SCIM_TOKEN	Doppler SCIM Token	(?i:dp)\.(?i:scim)\.[A-Za-z0-9]{40,44}
+DOPPLER_AUDIT_TOKEN	Doppler Audit Token	(?i:dp)\.(?i:audit)\.[A-Za-z0-9]{40,44}
+DOPPLER_PERSONAL_TOKEN	Doppler Personal Token	dp\.pt\.(?i)[a-z0-9]{43}

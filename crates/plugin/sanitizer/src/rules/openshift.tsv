@@ -1,0 +1,2 @@
+OPENSHIFT_OAUTH_ACCESS_TOKEN	OpenShift OAuth Access Token	sha256~[\w-]{43}
+OPENSHIFT_API_SERVER_URL	Openshift Api Server Url	(?i:https)://(?:\[[0-9A-Fa-f:.]+\]|[A-Za-z0-9][A-Za-z0-9.-]{1,253})(?::\d{2,5})?

@@ -1,0 +1,1 @@
+PINATA_JWT	Pinata JWT	(?:ey|ewogIC)[A-Za-z0-9_-]{12,512}\.ey[A-Za-z0-9_-]{0,512}\.[A-Za-z0-9_-]{24,512}

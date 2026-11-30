@@ -1,0 +1,4 @@
+AGE_RECIPIENT	Age Recipient (X25519 public key)	age1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{58}
+AGE_IDENTITY	Age Identity (X22519 secret key)	AGE-SECRET-KEY-1[QPZRY9X8GF2TVDW0S3JN54KHCE6MUA7L]{58}
+AGE_RECIPIENT	Age Recipient (MLKEM768-X25519 public key)	age1pq1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{1952}
+AGE_IDENTITY	Age Identity (MLKEM768-X25519 secret key)	AGE-SECRET-KEY-PQ-1[0-9A-Z]{58}

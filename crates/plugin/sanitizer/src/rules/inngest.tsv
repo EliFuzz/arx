@@ -1,0 +1,1 @@
+INNGEST_SIGNING_KEY	Inngest Signing Key	signkey-[a-z0-9_-]+-[a-f0-9]{64}

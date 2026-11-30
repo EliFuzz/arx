@@ -1,0 +1,2 @@
+LANGFUSE_SECRET_KEY	Langfuse Secret Key	sk-lf-[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}
+LANGFUSE_PUBLIC_KEY	Langfuse Public Key	pk-lf-[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}

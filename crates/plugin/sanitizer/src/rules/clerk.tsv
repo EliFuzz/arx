@@ -1,0 +1,1 @@
+CLERK_SECRET_KEY	Clerk Secret Key	(?i)sk_(?:test|live)_[A-Za-z0-9]{32}

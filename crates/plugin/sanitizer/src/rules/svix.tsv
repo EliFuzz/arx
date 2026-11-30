@@ -1,0 +1,1 @@
+SVIX_WEBHOOK_SIGNING_SECRET	Svix Webhook Signing Secret	whsec_(?:[A-Za-z0-9+/]{32}|[A-Za-z0-9+/]{43}=|[A-Za-z0-9+/]{42}==)

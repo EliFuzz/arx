@@ -1,0 +1,2 @@
+CONFLUENCE_DATA_CENTER_PERSONAL_ACCESS_TOKEN	Confluence Data Center Personal Access Token	[MNO][A-Za-z0-9+/]{15}O[g-v][A-Za-z0-9+/]{26}
+CONFLUENCE_DATA_CENTER_DOMAIN	Confluence Data Center Domain	(?:[A-Za-z0-9-]+\.){0,16}(?:(?i:wiki)|(?i:confluence))[A-Za-z0-9-]*\.[A-Za-z0-9.-]{2,64}(?::\d{2,5})?

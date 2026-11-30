@@ -1,0 +1,1 @@
+CREDENTIALS_IN_PSEXEC	Credentials In Psexec	(?i:psexec).{0,100}-(?i:u)\s*([^\s'"]+)\s+-(?i:p)\s*([^\s'"]+)

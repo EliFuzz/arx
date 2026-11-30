@@ -1,0 +1,7 @@
+HASHICORP_VAULT_SERVICE_TOKEN	Hashicorp Vault Service Token (< v1.10)	s\.[A-Za-z0-9_-]{24,128}
+HASHICORP_VAULT_BATCH_TOKEN	Hashicorp Vault Batch Token (< v1.10)	b\.[A-Za-z0-9_-]{24,500}
+HASHICORP_VAULT_RECOVERY_TOKEN	Hashicorp Vault Recovery Token (< v1.10)	r\.[A-Za-z0-9_-]{24,500}
+HASHICORP_VAULT_SERVICE_TOKEN	Hashicorp Vault Service Token (>= v1.10)	hvs\.[\w-]{90,120}
+HASHICORP_VAULT_BATCH_TOKEN	Hashicorp Vault Batch Token (>= v1.10)	hvb\.[\w-]{138,300}
+HASHICORP_VAULT_RECOVERY_TOKEN	Hashicorp Vault Recovery Token (>= v1.10)	hvr\.[A-Za-z0-9]{24,130}
+HASHICORP_TF_API_TOKEN	HashiCorp Terraform API Token	(?i)[a-z0-9]{14}\.(?-i:atlasv1)\.[a-z0-9\-_=]{60,70}

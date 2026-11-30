@@ -1,0 +1,1 @@
+COVERALLS_REPO_IDENTIFIER	Coveralls Repo Identifier	(?:(?i:coveralls)\.(?i:io)/(?:(?:(?i:github)|(?i:bitbucket)|(?i:gitlab))/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+))|(?i:api)/(?i:v1)/(?i:repos)/((?i:github)|(?i:bitbucket)|(?i:gitlab))/([A-Za-z0-9_.-]+))

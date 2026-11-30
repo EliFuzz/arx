@@ -1,0 +1,1 @@
+THYCOTIC_DELINEA_SECRET_SERVER_CREDENTIALS	Thycotic Delinea Secret Server Credentials	(?:(?i:secretserver)|(?i:thycotic)|(?i:delinea))(?:.|[\n\r]){0,128}?(?:(?i:password)|(?i:passwd)|(?i:pass)|(?i:pwd))(?:.|[\n\r]){0,16}?[=:"'\s]['"]*([^\s"']{6,128})

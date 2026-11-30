@@ -1,0 +1,2 @@
+RAMP_CLIENT_ID	Ramp Client ID	ramp_id_[A-Za-z0-9]{40}
+RAMP_CLIENT_SECRET	Ramp Client Secret	ramp_sec_[A-Za-z0-9]{48}

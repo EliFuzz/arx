@@ -1,0 +1,1 @@
+FRAME_IO_API_TOKEN	Frame.io API Token	fio-u-(?i)[a-z0-9\-_=]{64}

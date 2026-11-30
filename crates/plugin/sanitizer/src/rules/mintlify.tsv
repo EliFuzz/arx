@@ -1,0 +1,1 @@
+MINTLIFY_API_KEY	Mintlify API Key	mint_(?:dsc_)?[A-Za-z0-9]{24,44}

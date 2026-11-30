@@ -1,0 +1,2 @@
+INTRA42_CLIENT_ID	Intra42 Client ID	u-s4t2(?:ud|af)-[a-fA-F0-9]{64}
+INTRA42_CLIENT_SECRET	Intra42 Client Secret (s-s4t2ud/af)	s-s4t2(?:ud|af)-(?i)[abcdef0123456789]{64}

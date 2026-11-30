@@ -1,0 +1,1 @@
+OCTOPUS_DEPLOY_API_KEY	Octopus Deploy API Key	API-[A-Z0-9]{26}

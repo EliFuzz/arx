@@ -1,0 +1,4 @@
+SUPABASE_PUBLISHABLE_KEY	Supabase Publishable Key	sb_publishable_[a-zA-Z0-9_-]{24,40}
+SUPABASE_MANAGEMENT_TOKEN	Supabase Management Token	sbp_[a-z0-9_-]{40}
+SUPABASE_PROJECT_API_KEY	Supabase Project API Key	sb_secret_[A-Za-z0-9_-]{31}
+SUPABASE_PROJECT_URL	Supabase Project URL	https://[a-z0-9]{16,32}\.supabase\.co

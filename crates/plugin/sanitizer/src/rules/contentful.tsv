@@ -1,0 +1,1 @@
+CONTENTFUL_PERSONAL_ACCESS_TOKEN	Contentful Personal Access Token	(?i:cfpat-)[A-Za-z0-9_-]{43}

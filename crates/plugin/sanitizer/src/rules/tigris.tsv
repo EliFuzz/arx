@@ -1,0 +1,2 @@
+TIGRIS_ACCESS_KEY_ID	Tigris Access Key ID	tid_[A-Za-z0-9_]{50}
+TIGRIS_SECRET_ACCESS_KEY	Tigris Secret Access Key	tsec_[A-Za-z0-9_+-]{70}

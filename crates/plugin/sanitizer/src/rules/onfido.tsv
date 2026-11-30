@@ -1,0 +1,1 @@
+ONFIDO_API_TOKEN	Onfido API Token	api_live(?:_(?:ca|us))?\.[A-Za-z0-9_-]{20,80}

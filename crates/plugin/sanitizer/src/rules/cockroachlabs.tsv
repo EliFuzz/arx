@@ -1,0 +1,1 @@
+COCKROACHDB_CLOUD_SERVICE_ACCOUNT_API_KEY	CockroachDB Cloud Service Account API Key	CCDB1_[A-Za-z0-9]{22}_[A-Za-z0-9]{40}

@@ -1,0 +1,1 @@
+SMB_CIFS_CONNECTION_URI	Smb Cifs Connection Uri	(?i:smb)://[^:@\s]{1,64}:([^@\s]{6,128})@[^\s/"']{4,128}

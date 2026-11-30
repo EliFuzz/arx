@@ -1,0 +1,1 @@
+TERRAFORM_CLOUD_HCP_TERRAFORM_API_TOKEN	Terraform Cloud / HCP Terraform API Token	[A-Za-z0-9]{1,32}\.atlasv1\.[A-Za-z0-9_-]{60,90}

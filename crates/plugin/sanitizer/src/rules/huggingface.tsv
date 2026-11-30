@@ -1,0 +1,2 @@
+HUGGINGFACE_USER_ACCESS_TOKEN	HuggingFace User Access Token	hf_(?i:[a-z]{34})
+HUGGINGFACE_ORGANIZATION_API_TOKEN	HuggingFace Organization API Token	api_org_(?i:[a-z]{34})

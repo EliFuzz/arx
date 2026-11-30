@@ -1,0 +1,1 @@
+FTP_CONNECTION_URI_CREDENTIALS	Ftp Connection Uri Credentials	(?P<TOKEN>(?P<FTP_SCHEME>(?i:ftps?))://(?P<FTP_USERNAME>[^:@\s]{1,64}):(?P<FTP_PASSWORD>[^@\s]{6,128})@(?P<FTP_HOST>[^\s/"':]{4,128})(?::(?P<FTP_PORT>\d{2,5}))?(?:/[^\s"']*)?)

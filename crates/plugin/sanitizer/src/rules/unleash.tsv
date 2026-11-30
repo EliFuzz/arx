@@ -1,0 +1,2 @@
+UNLEASH_CLIENT_ADMIN_API_TOKEN	Unleash Client/Admin API Token	(?:\*|\[\]|[A-Za-z][A-Za-z0-9-]*):[A-Za-z][A-Za-z0-9-]*\.[0-9A-Fa-f]{56}
+UNLEASH_PERSONAL_ACCESS_TOKEN	Unleash Personal Access Token	(?i:user):[0-9A-Fa-f]{56}

@@ -1,0 +1,1 @@
+AZURE_COSMOSDB_CONNECTION_STRING	Azure CosmosDB Connection String	(?i:https)://[A-Za-z0-9-]+\.(?i:documents)\.(?i:azure)\.(?i:com)(?::\d+)?

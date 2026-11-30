@@ -1,0 +1,2 @@
+OKTA_API_TOKEN	Okta API Token	00[\w=\-]{40}
+OKTA_DOMAIN	Okta Domain	[A-Za-z0-9-]{1,40}\.(?i:okta)(?:(?i:preview)|-(?i:emea))?\.(?i:com)

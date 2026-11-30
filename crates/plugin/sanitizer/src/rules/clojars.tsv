@@ -1,0 +1,1 @@
+CLOJARS_API_TOKEN	Clojars API Token	(?i)CLOJARS_[a-z0-9]{60}

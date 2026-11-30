@@ -1,0 +1,2 @@
+MIDTRANS_SANDBOX_SERVER_CLIENT_KEY	Midtrans Sandbox Server/Client Key	SB-Mid-(?:server|client)-[A-Za-z0-9_]{10,20}
+MIDTRANS_PRODUCTION_SERVER_CLIENT_KEY	Midtrans Production Server/Client Key	(?i)Mid-(?:server|client)-[A-Za-z0-9_]{10,20}

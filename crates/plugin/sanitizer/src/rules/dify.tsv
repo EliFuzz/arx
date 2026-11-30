@@ -1,0 +1,1 @@
+DIFY_API_KEY	Dify API Key	(?i:app-)[A-Fa-f0-9]{24}

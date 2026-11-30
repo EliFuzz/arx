@@ -1,0 +1,16 @@
+GITLAB_CI_CD_JOB_TOKEN	GitLab CI/CD Job Token	glcbt-[0-9a-zA-Z]{1,5}_[0-9a-zA-Z_-]{20}
+GITLAB_DEPLOY_TOKEN	GitLab Deploy Token	gldt-[0-9a-zA-Z_\-]{20}
+GITLAB_FEATURE_FLAG_CLIENT_TOKEN	GitLab Feature Flag Client Token	glffct-[0-9a-zA-Z_\-]{20}
+GITLAB_FEED_TOKEN	GitLab Feed Token	glft-[0-9a-zA-Z_\-]{20}
+GITLAB_INCOMING_MAIL_TOKEN	GitLab Incoming Mail Address Token	glimt-[0-9a-zA-Z_\-]{25}
+GITLAB_KUBERNETES_AGENT_TOKEN	GitLab Kubernetes Agent Token	glagent-[0-9a-zA-Z_\-]{50}
+GITLAB_OAUTH_APPLICATION_SECRET	GitLab OAuth Application Secret	gloas-[0-9a-zA-Z_\-]{64}
+GITLAB_PRIVATE_TOKEN	GitLab Private Token	glpat-[\w-]{20}
+GITLAB_PRIVATE_TOKEN_ROUTABLE_FORMAT	GitLab Private Token - Routable Format (versioned)	glpat-[0-9a-zA-Z_-]{27,300}\.[0-9a-z]{2}[0-9a-z]{7}
+GITLAB_PRIVATE_TOKEN_ROUTABLE_FORMAT	GitLab Private Token - Routable Format (versioned)	glpat-[0-9a-zA-Z_-]{27,300}\.[0-9a-z]{2}\.[0-9a-z]{9}
+GITLAB_PIPELINE_TRIGGER_TOKEN	GitLab Pipeline Trigger Token	glptt-[0-9a-f]{40}
+GITLAB_RUNNER_REGISTRATION_TOKEN	GitLab Runner Registration Token	GR1348941[\w-]{20}
+GITLAB_RUNNER_AUTHENTICATION_TOKEN	GitLab Runner Authentication Token	glrt-[0-9a-zA-Z_\-]{20}
+GITLAB_RUNNER_AUTHENTICATION_TOKEN_ROUTABLE_FORMAT	GitLab Runner Authentication Token - Routable Format	glrt-t\d_[0-9a-zA-Z_\-]{27,300}\.[0-9a-z]{2}[0-9a-z]{7}
+GITLAB_SCIM_TOKEN	GitLab SCIM Token	glsoat-[0-9a-zA-Z_\-]{20}
+GITLAB_SESSION_COOKIE	GitLab Session Cookie	_gitlab_session=[0-9a-z]{32}

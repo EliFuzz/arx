@@ -1,0 +1,1 @@
+AMAZON_MWS_AUTH_TOKEN	Amazon MWS Auth Token	amzn\.mws\.[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}

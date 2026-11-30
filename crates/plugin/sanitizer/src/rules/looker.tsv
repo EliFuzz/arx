@@ -1,0 +1,1 @@
+LOOKER_BASE_URL	Looker Base URL	https?://(?:[a-z0-9-]+\.)+looker\.com(?::\d{2,5})?

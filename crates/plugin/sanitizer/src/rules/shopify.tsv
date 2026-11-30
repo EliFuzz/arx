@@ -1,0 +1,2 @@
+SHOPIFY_ACCESS_TOKEN	Shopify access token	(?:shpat|shpca|shppa)_[a-fA-F0-9]{32}|((?i:shpss_)[A-Fa-f0-9]{32})
+SHOPIFY_DOMAIN	Shopify Domain	[A-Za-z0-9-]+\.(?i:myshopify)\.(?i:com)

@@ -1,0 +1,3 @@
+DROPBOX_API_SECRET_KEY	Dropbox API secret/key	sl\.[A-Za-z0-9\-\_]{130,152}
+DROPBOX_SHORT_LIVED_API_TOKEN	Dropbox Short Lived API Token	(?i:sl)\.[a-z0-9\-=_A-Z]{135}
+DROPBOX_LONG_LIVED_API_TOKEN	Dropbox Long-Lived API Token	(?i)[a-z0-9]{11}(AAAAAAAAAA)[a-z0-9\-_=]{43}

@@ -1,0 +1,3 @@
+LARKSUITE_TENANT_ACCESS_TOKEN	LarkSuite Tenant Access Token	(?i:t-)[A-Za-z0-9_.]{14,50}
+LARKSUITE_USER_ACCESS_TOKEN	LarkSuite User Access Token	(?i:u-)[A-Za-z0-9_.]{14,50}
+LARK_APP_ID	Lark App ID	cli_[A-Za-z0-9]{16}

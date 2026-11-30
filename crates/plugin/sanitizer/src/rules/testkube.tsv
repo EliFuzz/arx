@@ -1,0 +1,3 @@
+TESTKUBE_API_KEY	Testkube API Key	(?i:tkcapi_)[A-Za-z0-9]{30,64}
+TESTKUBE_ORGANIZATION_ID	Testkube Organization ID	(?i:tkcorg_)[A-Za-z0-9]{16,32}
+TESTKUBE_ENVIRONMENT_ID	Testkube Environment ID	(?i:tkcenv_)[A-Za-z0-9]{16,32}

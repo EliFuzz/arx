@@ -1,0 +1,1 @@
+PIRSCH_ANALYTICS_ACCESS_KEY	Pirsch Analytics Access Key	(?i:pa_)[A-Za-z0-9]{24,44}

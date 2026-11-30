@@ -1,0 +1,2 @@
+WOOCOMMERCE_CONSUMER_SECRET	WooCommerce Consumer Secret	(?i)cs_[a-f0-9]{40}
+WOOCOMMERCE_CONSUMER_KEY	WooCommerce Consumer Key	ck_[a-f0-9]{40}

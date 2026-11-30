@@ -1,0 +1,1 @@
+NGROK_API_KEY	Ngrok API Key	(?:2[A-Za-z0-9]{26}_\d[A-Za-z0-9]{20}|(?:(?i:cr_)|(?i:ak_))[A-Za-z0-9]{25,30})

@@ -1,0 +1,4 @@
+SALESFORCE_ACCESS_TOKEN	Salesforce Access Token	00[A-Za-z0-9]{13}![A-Za-z0-9._-]{80,260}
+SALESFORCE_INSTANCE_URL	Salesforce Instance URL	(?i)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?){0,4}\.my\.salesforce\.com|[a-z]{2,8}[0-9]{1,4}\.salesforce\.com)
+SALESFORCE_REFRESH_TOKEN	Salesforce Refresh Token	5(?i:a)[A-Za-z0-9._~-]{40,510}
+SALESFORCE_CONNECTED_APP_CONSUMER_KEY	Salesforce Connected App Consumer Key (Prefixed)	3MVG9[A-Za-z0-9._~-]{20,180}

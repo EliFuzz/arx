@@ -1,0 +1,1 @@
+VAL_TOWN_API_TOKEN	Val Town API Token	vtwn_[A-Za-z0-9_-]{20,80}

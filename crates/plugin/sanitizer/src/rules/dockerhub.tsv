@@ -1,0 +1,2 @@
+DOCKER_HUB_ORGANIZATION_ACCESS_TOKEN	Docker Hub Organization Access Token	dckr_oat_[A-Za-z0-9_-]{32}
+DOCKER_HUB_PERSONAL_ACCESS_TOKEN	Docker Hub Personal Access Token	dckr_pat_[A-Za-z0-9_-]{27}

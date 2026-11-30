@@ -1,0 +1,1 @@
+AZURE_SEARCH_URL	Azure Search URL	[0-9A-Za-z]{5,40}\.(?i:search)\.(?i:windows)\.(?i:net)\/(?i:indexes)\/[0-9A-Za-z]{5,40}

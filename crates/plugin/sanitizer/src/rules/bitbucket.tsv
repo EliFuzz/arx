@@ -1,0 +1,2 @@
+BITBUCKET_DATA_CENTER_TOKEN	Bitbucket Data Center Token	BBDC-[A-Za-z0-9+/=]{32,}
+BITBUCKET_GIT_CREDENTIALS	Bitbucket Git Credentials	https://[^:\s]+:[^\s@]+@bitbucket\.org/[^\s]+\.git

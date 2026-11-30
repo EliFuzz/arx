@@ -1,0 +1,2 @@
+NUGET_API_KEY	NuGet API Key	(?i)oy2[a-p][a-z2-7]{15}[aq][a-z2-7]{25}[aeimquy4]
+NUGET_CONFIG_PASSWORD	Nuget Config Password	<(?i:add) (?i:key)="(?:(?i:cleartext))?(?i:password)"\s*(?i:value)="([^"\r\n]{8,})"\s*/>

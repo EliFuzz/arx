@@ -1,0 +1,2 @@
+TABLEAU_PERSONAL_ACCESS_TOKEN	Tableau Personal Access Token	[A-Za-z0-9+/]{22}==:[A-Za-z0-9]{32}
+TABLEAU_SERVER_URL	Tableau Server URL	(?i)[a-z0-9-]+\.online\.tableau\.com

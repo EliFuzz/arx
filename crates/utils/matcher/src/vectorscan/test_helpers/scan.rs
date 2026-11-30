@@ -3,7 +3,7 @@ use crate::vectorscan::ffi::{
     hs_compile_error_t, hs_database_t, hs_free_compile_error, hs_free_database, hs_free_scratch,
     hs_scan, hs_scratch_t,
 };
-use regex::bytes::Regex;
+use regex::bytes::RegexBuilder;
 use std::ffi::{CStr, CString, c_char, c_int, c_uint, c_ulonglong, c_void};
 use std::io::{Error, ErrorKind, Result};
 use std::ptr::{from_mut, null, null_mut};
@@ -21,7 +21,9 @@ pub fn scan_with_engines(pattern: &str, input: &[u8]) -> Result<EngineReport> {
 }
 
 fn scan_regex(pattern: &str, input: &[u8]) -> Result<Vec<usize>> {
-    let regex = Regex::new(pattern)
+    let regex = RegexBuilder::new(pattern)
+        .unicode(false)
+        .build()
         .map_err(|err| Error::new(ErrorKind::InvalidInput, format!("regex compile: {err}")))?;
     Ok(regex.find_iter(input).map(|m| m.end()).collect())
 }

@@ -1,0 +1,3 @@
+ZOHO_CLIENT_ID	Zoho Client ID	1000\.[a-zA-Z0-9]{30}
+ZOHO_ZAPI_KEY	Zoho ZAPI Key	(?:1001\.[a-fA-F0-9]{32}\.[a-fA-F0-9]{32}(?:-(?i:d))?|1003\.[a-fA-F0-9]{32,64})
+ZOHO_OAUTH_TOKEN	Zoho OAuth Token	(?i)1000\.[a-f0-9]{32}\.[a-f0-9]{32}

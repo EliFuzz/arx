@@ -1,0 +1,2 @@
+CONVEX_DEPLOY_KEY	Convex Deploy Key	(?:(?:prod|dev):[a-z]+-[a-z]+-\d+|(?:preview|project):[a-z0-9-]+:[a-z0-9-]+)\|eyJ[A-Za-z0-9\/._=-]{20,64}
+CONVEX_MANAGEMENT_ACCESS_TOKEN	Convex Management Access Token	eyJ2MiI6I[A-Za-z0-9+\/]{46}=

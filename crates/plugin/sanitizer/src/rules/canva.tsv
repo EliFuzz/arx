@@ -1,0 +1,2 @@
+CANVA_CONNECT_API_CLIENT_ID	Canva Connect API Client ID	(?i)OC-[A-Za-z0-9_-]{8,16}
+CANVA_CONNECT_API_CLIENT_SECRET	Canva Connect API Client Secret	cnvca[a-zA-Z0-9_-]{51}

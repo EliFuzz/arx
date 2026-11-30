@@ -1,0 +1,1 @@
+HCAPTCHA_SITE_VERIFY_SECRET_KEY	hCaptcha Site Verify Secret Key	(?:0x[a-fA-F0-9]{40}|ES_[a-fA-F0-9]{32})

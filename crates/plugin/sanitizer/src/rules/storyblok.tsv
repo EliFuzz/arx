@@ -1,0 +1,1 @@
+STORYBLOK_API_TOKEN	Storyblok API Token	[A-Za-z0-9]{22}(?i:tt)

@@ -1,0 +1,1 @@
+SALADCLOUD_API_KEY	SaladCloud API Key	salad_cloud_[0-9A-Za-z]{1,7}_[0-9A-Za-z]{7,40}

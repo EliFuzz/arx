@@ -1,0 +1,1 @@
+MSSQL_CREDENTIALS	Mssql Credentials	(?:(?i:mssql)|(?i:sqlserver))[_-]?(?:(?i:password)|(?i:passwd)|(?i:pass)|(?i:pwd))(?:.|[\n\r]){0,16}?[=:"'\s]['"]*([^\s"']{6,128})

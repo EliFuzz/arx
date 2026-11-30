@@ -1,0 +1,1 @@
+POSTGRES_URL_WITH_HARDCODED_PASSWORD	Postgres Url With Hardcoded Password	(?:(?i:postgres)(?:(?i:ql))?|(?i:postgis)):\/\/(?:[\w]+):(?:[^\@]+)@(?:[^:\/]+):(?:\d+)

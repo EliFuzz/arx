@@ -1,0 +1,3 @@
+TRIGGER_DEV_SECRET_KEY	Trigger.dev Secret Key	tr_(?:dev|prod|stg)_[A-Za-z0-9]{20}
+TRIGGER_DEV_PERSONAL_ACCESS_TOKEN	Trigger.dev Personal Access Token	tr_pat_[A-Za-z0-9]{20}
+TRIGGER_DEV_PROJECT_REFERENCE	Trigger.dev Project Reference	(?i:proj_)[A-Za-z0-9]{12,32}

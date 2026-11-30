@@ -1,0 +1,2 @@
+LDAP_BIND_URI_CREDENTIALS	Ldap Bind Uri Credentials	(?P<TOKEN>(?P<LDAP_SCHEME>(?i:ldaps?))://(?P<LDAP_BIND_DN>[^:@\s]{1,128}):(?P<LDAP_PASSWORD>[^@\s]{6,128})@(?P<LDAP_HOST>[^\s/"':]{4,128})(?::(?P<LDAP_PORT>\d{2,5}))?(?:/[^\s"']*)?)
+LDAP_CREDENTIALS	Ldap Credentials	(?i:ldap)(?:(?i:s))?[_-]?(?:(?i:pass)(?:(?i:word))?|(?i:pwd)|(?i:secret)|(?i:bind)[_-]?(?i:pw))(?:.|[\n\r]){0,16}?[=:"'\s]['"]*([^\s"']{8,128})

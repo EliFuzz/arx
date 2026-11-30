@@ -1,0 +1,1 @@
+PANGEA_SERVICE_TOKEN	Pangea Service Token	pts_[a-z0-9]{20,60}

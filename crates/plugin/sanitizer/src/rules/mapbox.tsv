@@ -1,0 +1,3 @@
+MAPBOX_PUBLIC_ACCESS_TOKEN	Mapbox Public Access Token	pk\.eyJ1Ijoi[A-Za-z0-9_-]{15,300}\.[A-Za-z0-9_-]{21}[AQgw]
+MAPBOX_SECRET_ACCESS_TOKEN	Mapbox Secret Access Token	sk\.eyJ1Ijoi[A-Za-z0-9_-]{15,300}\.[A-Za-z0-9_-]{21}[AQgw]
+MAPBOX_TEMPORARY_ACCESS_TOKEN	Mapbox Temporary Access Token	(?i:tk)\.[A-Za-z0-9\-+/=]{32,128}\.[A-Za-z0-9\-+/=]{20,30}

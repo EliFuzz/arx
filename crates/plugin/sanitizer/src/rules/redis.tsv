@@ -1,0 +1,1 @@
+REDIS_URI_CONNECTION_STRING	Redis Uri Connection String	(?:(?i:redis)|(?i:rediss)|(?i:redis)\+(?i:sentinel))://(?:(?P<username>[A-Za-z0-9%;._~!$&'()*+,=-]*):)?(?P<password>[A-Za-z0-9%;._~!$&'()*+,:=/-]{8,})@(?P<host>(?:\[[0-9A-Fa-f:.]+\]|[A-Za-z0-9_.-]{1,}))(?::(?P<port>\d{1,5}))?(?:/(?P<db>\d{1,2}))?

@@ -1,0 +1,2 @@
+CROSSMINT_SERVER_API_KEY	Crossmint Server API Key	sk_(?:staging|production)_[A-Za-z0-9]{24,48}
+CROSSMINT_CLIENT_API_KEY	Crossmint Client API Key	ck_(?:staging|production)_[A-Za-z0-9]{24,48}

@@ -1,0 +1,1 @@
+SENDGRID_API_TOKEN	Sendgrid API token	SG\.[A-Za-z0-9_-]{22}\.[A-Za-z0-9_-]{43}

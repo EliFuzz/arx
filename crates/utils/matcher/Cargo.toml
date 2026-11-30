@@ -12,8 +12,8 @@ workspace = true
 
 [features]
 default = []
-gen = ["dep:bindgen"]
 aho = ["dep:aho-corasick"]
+gen = ["dep:bindgen", "vscan"]
 vscan = ["dep:regex"]
 
 [dependencies]

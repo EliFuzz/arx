@@ -1,0 +1,2 @@
+SONARQUBE_API_KEY	SonarQube API Key	(?:(?i:sq)[PpUuAa])_[A-Za-z0-9]{40}
+SONARQUBE_HOST	Sonarqube Host	(?i:sonar).{0,8}(?i:host)(?:.|[\n\r]){0,64}?((?i:https?)://.*?:\d{2,6})

@@ -1,0 +1,2 @@
+DISCORD_WEBHOOK_URL	Discord Webhook URL	(?i:https)://(?i:discord)((?i:app))?\.(?i:com)/(?i:api)/(?i:webhooks)/[0-9]{17,20}
+DISCORD_BOT_TOKEN	Discord Bot Token	[MmNnOo][A-Za-z0-9_-]{23}\.[A-Za-z0-9_-]{6}\.[A-Za-z0-9_-]{27}

@@ -1,0 +1,1 @@
+RUNPOD_API_KEY	RunPod API Key	rpa_[A-Z0-9]{40}[A-Za-z0-9]{6}

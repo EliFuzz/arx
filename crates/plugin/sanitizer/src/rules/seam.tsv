@@ -1,0 +1,1 @@
+SEAM_API_KEY	Seam API Key	seam_(?:test2|live)[a-zA-Z0-9]{1,8}_[123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz]{20,32}

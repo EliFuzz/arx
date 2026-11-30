@@ -1,0 +1,1 @@
+SHIPPO_API_TOKEN	Shippo API Token	shippo_(?:live|test)_[a-fA-F0-9]{40}

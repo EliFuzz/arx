@@ -1,0 +1,2 @@
+OPENAI_API_KEY	OpenAI API Key	sk-(?:proj|svcacct|admin)-(?:[A-Za-z0-9_-]{74}|[A-Za-z0-9_-]{58}|[A-Za-z0-9_-]{20})T3BlbkFJ(?:[A-Za-z0-9_-]{74}|[A-Za-z0-9_-]{58}|[A-Za-z0-9_-]{20})
+OPENAI_API_KEY	OpenAI API Key	sk-[a-zA-Z0-9]{20}T3BlbkFJ[a-zA-Z0-9]{20}

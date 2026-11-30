@@ -1,0 +1,1 @@
+TRAVIS_CI_ENCRYPTED_VARIABLE	Travis Ci Encrypted Variable	(?:(?i:language)|(?i:env)|(?i:deploy)|(?i:script)):[\r\n](?:[\s\S]|[\\Nn\r]){0,256}?((?i:secure):\s*"?[A-Za-z0-9+/=\\]+)

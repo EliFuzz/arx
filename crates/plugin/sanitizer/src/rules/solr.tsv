@@ -1,0 +1,1 @@
+APACHE_SOLR_CONNECTION_URI	Apache Solr Connection Uri	(?i:solr)://[^:@\s]{1,64}:([^@\s]{6,128})@[^\s/"']{4,128}

@@ -1,0 +1,1 @@
+LINEAR_API_KEY	Linear API Key	lin_api_(?i)[a-z0-9]{40}

@@ -1,0 +1,1 @@
+COZE_PERSONAL_ACCESS_TOKEN	Coze Personal Access Token	(?i:pat_)[A-Za-z0-9]{64}

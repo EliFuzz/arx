@@ -10,9 +10,11 @@ workspace = true
 default = []
 plugin-loc = ["dep:plugin-loc"]
 plugin-provider = ["dep:plugin-provider"]
+plugin-sanitizer = ["dep:plugin-sanitizer"]
 plugin-spell_checker = ["dep:plugin-spell_checker"]
 
 [dependencies]
 plugin-loc = { path = "loc", optional = true }
 plugin-provider = { path = "provider", optional = true }
+plugin-sanitizer = { path = "sanitizer", optional = true }
 plugin-spell_checker = { path = "spell_checker", optional = true }

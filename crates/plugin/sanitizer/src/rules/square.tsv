@@ -1,0 +1,2 @@
+SQUARE_OAUTH_SECRET	Square OAuth Secret	sq0csp-[a-zA-Z0-9_-]{43}
+SQUARE_ACCESS_TOKEN	Square Access Token	(?:EAAA|sq0atp-)[\w-]{22,60}

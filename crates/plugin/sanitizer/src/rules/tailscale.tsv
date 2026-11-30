@@ -1,0 +1,6 @@
+TAILSCALE_API_KEY	Tailscale API Key	tskey-api-k[A-Za-z0-9]{4,16}CNTRL-[A-Za-z0-9]{28,40}
+TAILSCALE_OAUTH_CLIENT_SECRET	Tailscale OAuth Client Secret	tskey-client-k[A-Za-z0-9]{4,16}CNTRL-[A-Za-z0-9]{28,40}
+TAILSCALE_SCIM_KEY	Tailscale Scim Key	tskey-scim-[A-Za-z0-9]{8,24}-[A-Za-z0-9]{28,40}
+TAILSCALE_WEBHOOK_SECRET	Tailscale Webhook Secret	tskey-webhook-k[A-Za-z0-9]{4,16}CNTRL-[A-Za-z0-9]{28,40}
+TAILSCALE_AUTH_KEY	Tailscale Auth Key	tskey-auth-k[A-Za-z0-9]{4,16}CNTRL-[A-Za-z0-9]{28,40}
+TAILSCALE_KEY	Tailscale Legacy Key	tskey-k[A-Za-z0-9]{4,16}CNTRL-[A-Za-z0-9]{20,40}

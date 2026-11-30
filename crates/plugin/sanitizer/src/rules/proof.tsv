@@ -1,0 +1,1 @@
+PROOF_API_KEY	Proof API Key	prf_(?:cli_)?[A-Za-z0-9_-]{20,80}

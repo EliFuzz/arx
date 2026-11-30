@@ -1,0 +1,1 @@
+BLOCK_PROTOCOL_API_KEY	Block Protocol API Key	b10ck5\.[a-zA-Z0-9]{32}\.[a-zA-Z0-9]{36}

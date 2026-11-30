@@ -1,0 +1,1 @@
+HEX_TECHNOLOGIES_API_TOKEN	Hex Technologies API Token	(?i:hxt)[WwPp]_[A-Fa-f0-9]{16}(?:[A-Fa-f0-9]{16}){5}

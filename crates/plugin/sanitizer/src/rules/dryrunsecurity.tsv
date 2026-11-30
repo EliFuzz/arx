@@ -1,0 +1,1 @@
+DRYRUN_SECURITY_API_KEY	DryRun Security API Key	dryrunsec_[A-Za-z0-9]{32}

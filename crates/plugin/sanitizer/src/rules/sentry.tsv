@@ -1,0 +1,2 @@
+SENTRY_ORGANIZATION_TOKEN	Sentry Organization Token	sntrys_eyJpYXQiO[a-zA-Z0-9+/]{10,200}(?:LCJyZWdpb25fdXJs|InJlZ2lvbl91cmwi|cmVnaW9uX3VybCI6)[a-zA-Z0-9+/]{10,200}={0,2}_[a-zA-Z0-9+/]{43}
+SENTRY_USER_TOKEN	Sentry User Token	sntryu_[a-f0-9]{64}

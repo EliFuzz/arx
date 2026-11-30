@@ -1,0 +1,2 @@
+MERCURY_PRODUCTION_API_TOKEN	Mercury Production API Token	mercury_production_[a-z]{3,6}_[A-Za-z0-9]{40,50}_yrucrem
+MERCURY_NON_PRODUCTION_API_TOKEN	Mercury Non-Production API Token	mercury_sandbox_[a-z]{3,6}_[a-zA-Z0-9]{40,50}_yrucrem

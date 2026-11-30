@@ -1,0 +1,2 @@
+DENO_ACCOUNT_TOKEN	Deno Account Token	ddp_[A-Za-z0-9]{36}
+DENO_ORGANIZATION_TOKEN	Deno Organization Token	ddo_[A-Za-z0-9]{36}

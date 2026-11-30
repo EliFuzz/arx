@@ -1,0 +1,1 @@
+COINBASE_CDP_API_KEY	Coinbase CDP API Key (ECDSA)	(?i:organizations)/[0-9A-Fa-f-]{36}/(?i:apikeys)/[0-9A-Fa-f-]{36}

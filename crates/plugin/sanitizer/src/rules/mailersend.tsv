@@ -1,0 +1,1 @@
+MAILERSEND_API_TOKEN	MailerSend API Token	mlsn\.[A-Za-z0-9]{30,100}

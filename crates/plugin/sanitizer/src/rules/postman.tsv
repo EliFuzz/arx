@@ -1,0 +1,2 @@
+POSTMAN_API_KEY	Postman API Key	PMAK-[A-Fa-f0-9]{24}-[A-Fa-f0-9]{34}
+POSTMAN_COLLECTION_ACCESS_TOKEN	Postman Collection Access Token	PMAT-[A-Za-z0-9]{26}

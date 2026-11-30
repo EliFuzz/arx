@@ -1,0 +1,1 @@
+DUFFEL_API_TOKEN	Duffel API Token	duffel_(?:test|live)_(?i)[a-z0-9_\-=]{43}

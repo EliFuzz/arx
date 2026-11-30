@@ -1,0 +1,1 @@
+WEPAY_ACCESS_TOKEN	WePay Access Token	(?:STAGE|PRODUCTION)_[0-9a-f]{60,68}

@@ -1,0 +1,1 @@
+XAI_API_KEY	xAI (Grok) API Key	(?i)xai-[A-Za-z0-9_-]{70,120}

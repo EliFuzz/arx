@@ -1,0 +1,1 @@
+ORACLE_DATABASE_CONNECTION_URI	Oracle Database Connection Uri	(?i:oracle)://[^:@\s]{1,64}:([^@\s]{6,128})@[^\s/"']{4,128}

@@ -1,0 +1,2 @@
+DOCKER_SWARM_JOIN_TOKEN	Docker Swarm Join Token	SWMTKN-1-[a-z0-9]{50,60}-[a-z0-9]{24,30}
+DOCKER_SWARM_UNLOCK_KEY	Docker Swarm Unlock Key	SWMKEY-1-[A-Za-z0-9+/]{40,50}

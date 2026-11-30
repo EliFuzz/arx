@@ -1,0 +1,1 @@
+AZURE_API_MANAGEMENT_GATEWAY_URL	Azure API Management Gateway URL	((?i:https)://[A-Za-z0-9-]+(?:\.(?i:developer))?\.(?i:azure-api)\.(?i:net)(?:/[^\s"'<>]{0,200})?)

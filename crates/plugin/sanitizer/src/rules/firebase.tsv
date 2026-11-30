@@ -1,0 +1,2 @@
+FIREBASE_CLOUD_MESSAGING_SERVER_KEY	Firebase Cloud Messaging Server Key	AAAA[A-Za-z0-9_-]{7}:APA91b[A-Za-z0-9_-]{120,180}
+FIREBASE_CLOUD_MESSAGING_DEVICE_TOKEN	Firebase Cloud Messaging Device Token	[A-Za-z0-9_-]{22}:APA91b[A-Za-z0-9_-]{120,180}

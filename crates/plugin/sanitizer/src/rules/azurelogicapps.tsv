@@ -1,0 +1,1 @@
+AZURE_LOGIC_APPS_SAS_URL	Azure Logic Apps SAS URL	(?:(?i:https)://(?:[A-Za-z0-9-]+\.)+(?i:logic)\.(?i:azure)\.(?i:com))(?::\d+)?/workflows/[A-Fa-f0-9]+/triggers/[a-zA-Z0-9_-]+/paths/invoke(?:\?(?i:api-version)=)[0-9-]+(?:&(?i:sp)=)[%a-zA-Z0-9/]+(?:&(?i:sv)=)[0-9.]+(?:&(?i:sig)=)[a-zA-Z0-9_/+=-]+

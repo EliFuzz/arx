@@ -1,0 +1,2 @@
+LABELBOX_API_KEY	Labelbox API Key	lbx_[A-Za-z0-9_-]{42}[AEIMQUYcgkosw048]
+LABELBOX_RECURSION_API_KEY	Labelbox Recursion API Key	rma_[A-Za-z0-9_-]{42}[AEIMQUYcgkosw048]

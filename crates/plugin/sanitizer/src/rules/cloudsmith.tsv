@@ -1,0 +1,1 @@
+CLOUDSMITH_API_KEY	Cloudsmith API Key	csa_[a-f0-9]{30}[A-Za-z0-9]{6}

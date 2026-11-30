@@ -1,0 +1,3 @@
+YANDEX_ACCESS_TOKEN	Yandex Access Token	(?i:t1)\.[A-Za-z0-9a-zA-Z_-]+[=]{0,2}\.[A-Za-z0-9a-zA-Z_-]{86}[=]{0,2}
+YANDEX_AWS_ACCESS_TOKEN	Yandex AWS Access Token	(?i:yc)[A-Za-z0-9_\-]{38}
+YANDEX_API_KEY	Yandex API Key	(?i)AQVN[A-Za-z0-9_\-]{35,38}

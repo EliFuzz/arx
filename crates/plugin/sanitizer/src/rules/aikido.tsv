@@ -1,0 +1,3 @@
+AIKIDO_CLIENT_ID	Aikido Client ID	AIK_CLIENT_[A-Za-z0-9]{24}
+AIKIDO_CLIENT_SECRET	Aikido Client Secret	AIK_SECRET_[A-Za-z0-9]{64}
+AIKIDO_CI_TOKEN	Aikido CI Token	AIK_CI_[A-Za-z0-9]{20,44}

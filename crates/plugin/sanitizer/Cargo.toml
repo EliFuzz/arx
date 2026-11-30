@@ -1,0 +1,19 @@
+[package]
+name = "plugin-sanitizer"
+version = "0.1.0"
+edition = "2024"
+
+[lints]
+workspace = true
+
+[features]
+default = []
+
+[dependencies]
+utils-matcher = { path = "../../utils/matcher", features = ["vscan"] }
+
+anyhow = { version = "1.0.104", features = ["std"] }
+serde = { version = "1.0.229", features = ["derive"] }
+
+[build-dependencies]
+utils-matcher = { path = "../../utils/matcher", features = ["gen"] }

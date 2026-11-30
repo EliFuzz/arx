@@ -1,0 +1,2 @@
+AZURE_SQL_CONNECTION_STRING	Azure Sql Connection String	(?:(?i:server)=(?i:tcp):(?:[A-Za-z0-9-]+\.(?i:database)\.(?i:windows)\.(?i:net)),\d+;)(?:.|[\n\r]){0,100}?(?:(?i:password)=)([^;'"\s]{8,128})
+AZURE_SQL_PASSWORD_ASSIGNMENT	Azure Sql Password Assignment	(?:(?:(?i:azure)[_\s-]*(?i:sql)[_\s-]*(?i:password))|(?:(?i:sql_admin_password))|(?:(?i:mssql_sa_password)))(?:.|[\n\r]){0,8}?[=:]\s*["']?([^\s"']{8,128})

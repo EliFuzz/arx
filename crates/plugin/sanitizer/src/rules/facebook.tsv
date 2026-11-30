@@ -1,0 +1,3 @@
+FACEBOOK_ACCESS_TOKEN	Facebook Access Token	(?i:eaacedeose0cba)[A-Za-z0-9]{20,}
+FACEBOOK_ACCESS_TOKEN	Facebook Access Token	(?i)\d{15,16}(\||%)[0-9a-z\-_]{27,40}
+FACEBOOK_PAGE_ACCESS_TOKEN	Facebook Page Access Token	EAA[MC](?i)[a-z0-9]{100,}

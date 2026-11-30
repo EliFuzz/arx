@@ -1,0 +1,2 @@
+AKAMAI_API_ACCESS_TOKEN	Akamai API Access Token	akab-[A-Za-z0-9_-]{18,36}
+AKAMAI_API_HOST	Akamai API Host	[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.akamaiapis\.net

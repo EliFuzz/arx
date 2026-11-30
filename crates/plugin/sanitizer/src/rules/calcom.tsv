@@ -1,0 +1,1 @@
+CAL_COM_API_KEY	Cal.com API Key	cal(?:_live)?_[A-Za-z0-9]{32}

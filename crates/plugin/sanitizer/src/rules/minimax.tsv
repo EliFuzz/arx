@@ -1,0 +1,2 @@
+MINIMAX_API_KEY	MiniMax API Key	MINIMAX-[A-Z0-9]{8}-[A-Z0-9]{8}-[A-Z0-9]{8}-[A-Z0-9]{8}
+MINIMAX_API_KEY	MiniMax API Key	(?i)sk-api-[A-Za-z0-9_-]{119}

@@ -1,0 +1,1 @@
+FRESHDESK_DOMAIN	Freshdesk Domain	[0-9A-Za-z-]{1,63}\.(?i:freshdesk)\.(?i:com)

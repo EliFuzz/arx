@@ -1,0 +1,1 @@
+STATSIG_SERVER_SECRET_KEY	Statsig Server Secret Key	secret-[A-Za-z0-9]{40,48}

@@ -1,0 +1,1 @@
+AZURE_STORAGE_ACCOUNT_NAME	Azure Storage Account Name	(?i)(?:AccountName\s*=\s*([a-z0-9]{3,24})|https://([a-z0-9]{3,24})\.blob\.core\.windows\.net|(?:azure[_\s.-]*storage[_\s.-]*(?:account[_\s.-]*)?name|storage[_\s.-]*account[_\s.-]*name)(?s:.{0,24}?)[=:][ \t]*["']?([a-z0-9]{3,24}))

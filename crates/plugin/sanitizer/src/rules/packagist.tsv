@@ -1,0 +1,5 @@
+PACKAGIST_ORGANIZATION_READ_TOKEN	Packagist Organization Read Token	packagist_ort_[0-9a-f]{68}
+PACKAGIST_REPOSITORY_URL	Packagist Repository URL	https?://repo\.packagist\.com[/A-Za-z0-9_\-.]*
+PACKAGIST_ORGANIZATION_UPDATE_TOKEN	Packagist Organization Update Token	packagist_out_[0-9a-f]{68}
+PACKAGIST_API_SECRET	Packagist API Secret	packagist_acs_[0-9a-f]{64,96}
+PACKAGIST_API_KEY	Packagist API Key	packagist_ack_[0-9a-f]{28,32}

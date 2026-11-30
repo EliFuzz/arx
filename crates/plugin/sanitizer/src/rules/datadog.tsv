@@ -1,0 +1,1 @@
+DATADOG_SITE_DOMAIN	Datadog Site Domain	(?i:datadoghq)\.(?i:com)|(?i:us3)\.(?i:datadoghq)\.(?i:com)|(?i:us5)\.(?i:datadoghq)\.(?i:com)|(?i:datadoghq)\.(?i:eu)|(?i:ap1)\.(?i:datadoghq)\.(?i:com)|(?i:ap2)\.(?i:datadoghq)\.(?i:com)|(?i:ddog-gov)\.(?i:com)

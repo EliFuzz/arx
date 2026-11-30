@@ -1,0 +1,7 @@
+GITHUB_APP_SERVER_TO_SERVER_TOKEN	GitHub App Server-to-Server Token (stateless JWT format)	ghs_[0-9]+_[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+
+GITHUB_APP_SERVER_TO_SERVER_TOKEN	GitHub App Server-to-Server Token	ghs_[0-9a-zA-Z]{36}
+GITHUB_APP_USER_TO_SERVER_TOKEN	GitHub App User-to-Server Token	ghu_[0-9a-zA-Z]{36}
+GITHUB_PERSONAL_ACCESS_TOKEN_FINE_GRAINED_PERMISSIONS	GitHub Personal Access Token - fine-grained permissions	github_pat_\w{82}
+GITHUB_OAUTH_ACCESS_TOKEN	GitHub OAuth Access Token	gho_[0-9a-zA-Z]{36}
+GITHUB_PERSONAL_ACCESS_TOKEN	GitHub Personal Access Token	ghp_[0-9a-zA-Z]{36}
+GITHUB_REFRESH_TOKEN	GitHub Refresh Token	ghr_[0-9a-zA-Z]{36}

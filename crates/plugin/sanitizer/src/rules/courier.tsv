@@ -1,0 +1,1 @@
+COURIER_API_KEY	Courier API Key	(?:pk|dk)_(?:prod|test)_[A-Za-z0-9]{24}

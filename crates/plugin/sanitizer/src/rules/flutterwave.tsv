@@ -1,0 +1,3 @@
+FLUTTERWAVE_PUBLIC_KEY	Flutterwave Public Key	FLWPUBK_TEST-(?i)[a-h0-9]{32}-X
+FLUTTERWAVE_SECRET_KEY	Flutterwave Secret Key	FLWSECK_TEST-(?i)[a-h0-9]{32}-X
+FLUTTERWAVE_ENCRYPTION_KEY	Flutterwave Encryption Key	FLWSECK_TEST-[a-h0-9A-H]{12}

@@ -1,0 +1,2 @@
+CHECKOUT_COM_SECRET_KEY	Checkout.com Secret Key	(?i)sk_[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}
+CHECKOUT_COM_SANDBOX_SECRET_KEY	Checkout.com Sandbox Secret Key	sk_test_[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}

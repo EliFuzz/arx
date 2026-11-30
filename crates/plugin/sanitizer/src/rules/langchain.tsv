@@ -1,0 +1,2 @@
+LANGSMITH_PERSONAL_ACCESS_TOKEN	LangSmith Personal Access Token	lsv2_pt_[0-9a-fA-F]{32}_[0-9a-fA-F]{10}
+LANGSMITH_SERVICE_KEY	LangSmith Service Key	lsv2_sk_[0-9a-fA-F]{32}_[0-9a-fA-F]{10}

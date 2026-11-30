@@ -1,0 +1,1 @@
+FREEMIUS_SECRET_KEY	Freemius Secret Key	(?i)sk_[^\s'"]{29}

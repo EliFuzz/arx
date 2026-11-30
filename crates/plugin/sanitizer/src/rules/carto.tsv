@@ -1,0 +1,1 @@
+CARTO_API_ACCESS_TOKEN	CARTO API Access Token (JWT)	eyJhbGciOiJIUzI1NiJ9\.[A-Za-z0-9_-]{20,80}\.[A-Za-z0-9_-]{20,60}

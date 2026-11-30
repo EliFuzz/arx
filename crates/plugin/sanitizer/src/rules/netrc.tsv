@@ -1,0 +1,1 @@
+NETRC_CREDENTIALS	Netrc Credentials	((?i:machine)\s+[^\s'"]+|(?i:default))\s+(?i:login)\s+([^\s'"]+)\s+(?i:password)\s+([^\s'"]+)

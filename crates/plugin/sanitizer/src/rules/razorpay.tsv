@@ -1,0 +1,2 @@
+RAZORPAY_API_KEY	Razorpay API Key	rzp_live_[A-Za-z0-9]{14}
+RAZORPAY_TEST_API_KEY	Razorpay Test API Key	rzp_test_[A-Za-z0-9]{14}

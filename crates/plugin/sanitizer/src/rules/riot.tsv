@@ -1,0 +1,2 @@
+RIOT_PLATFORM_HOST	Riot Platform Host	(?:(?i:br1)|(?i:eun1)|(?i:euw1)|(?i:jp1)|(?i:kr)|(?i:la1)|(?i:la2)|(?i:na1)|(?i:oc1)|(?i:ru)|(?i:tr1)|(?i:ph2)|(?i:sg2)|(?i:th2)|(?i:tw2)|(?i:vn2)|(?i:americas)|(?i:europe)|(?i:asia))\.(?i:api)\.(?i:riotgames)\.(?i:com)
+RIOT_GAMES_API_KEY	Riot Games API Key	RGAPI-[a-zA-Z0-9_-]{36}

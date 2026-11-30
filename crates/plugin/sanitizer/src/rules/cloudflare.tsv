@@ -1,0 +1,2 @@
+CLOUDFLARE_CA_KEY	Cloudflare CA Key	v1\.0-[a-f0-9]{24}-[a-f0-9]{146}
+CLOUDFLARE_USER_API_TOKEN	Cloudflare User or Account API Token	cf[ua]t_[A-Za-z0-9]{40}[a-f0-9]{8}

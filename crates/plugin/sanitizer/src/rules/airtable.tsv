@@ -1,0 +1,2 @@
+AIRTABLE_PERSONAL_ACCESS_TOKEN	Airtable Personal Access Token	pat[[:alnum:]]{14}\.[a-f0-9]{64}
+AIRTABLE_OAUTH_TOKEN	Airtable OAuth Token	[A-Za-z0-9]+\.(?i:v1)\.[A-Za-z0-9_-]+\.[A-Fa-f0-9]+

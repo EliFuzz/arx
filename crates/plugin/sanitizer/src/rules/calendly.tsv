@@ -1,0 +1,1 @@
+CALENDLY_PERSONAL_ACCESS_TOKEN	Calendly Personal Access Token	(?i:eyj)[A-Za-z0-9_-]{30,200}\.(?i:eyj)[A-Za-z0-9_-]{30,1000}\.[A-Za-z0-9_-]{20,512}

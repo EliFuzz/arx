@@ -1,0 +1,1 @@
+MERCADO_PAGO_ACCESS_TOKEN	Mercado Pago Access Token	APP_USR-[A-Za-z0-9]{6,20}(?:-[A-Za-z0-9]{4,64}){2,4}

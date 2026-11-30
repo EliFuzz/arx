@@ -1,0 +1,1 @@
+SAUCE_LABS_API_ENDPOINT	Sauce Labs API Endpoint	(?:(?i:api)|(?i:ondemand))\.(?:(?i:us)|(?i:eu))-(?:(?i:west)|(?i:east)|(?i:central))-[0-9]\.(?i:saucelabs)\.(?i:com)

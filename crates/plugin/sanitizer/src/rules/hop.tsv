@@ -1,0 +1,2 @@
+HOP_PROJECT_TOKEN	HOP Project Token	ptk_[a-zA-Z0-9_-]{20,80}
+HOP_PERSONAL_ACCESS_TOKEN	HOP Personal Access Token	hop_pat_[a-zA-Z0-9_-]{20,80}

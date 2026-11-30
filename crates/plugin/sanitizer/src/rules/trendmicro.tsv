@@ -1,0 +1,2 @@
+TREND_MICRO_DEEP_SECURITY_API_KEY	Trend Micro Deep Security API Key	[A-Fa-f0-9]{8}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{12}:[A-Fa-f0-9]{8}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{12}:[A-Za-z0-9+/]{40,60}={0,2}
+TREND_MICRO_CLOUD_ONE_API_KEY	Trend Micro Cloud One API Key	tmc1[A-Za-z0-9]{26,32}:[A-Za-z0-9]{60,70}

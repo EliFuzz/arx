@@ -1,0 +1,1 @@
+FAL_AI_API_KEY	Fal.ai API Key	(?P<key_id>[A-Fa-f0-9]{8}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{4}-[A-Fa-f0-9]{12}):(?P<key_secret>[A-Fa-f0-9]{16}[A-Fa-f0-9]{16})

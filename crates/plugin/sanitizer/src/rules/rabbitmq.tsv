@@ -1,0 +1,1 @@
+RABBITMQ_CREDENTIAL	Rabbitmq Credential	(?P<RABBITMQ_SCHEME>(?i:amqps?)):\/\/(?P<RABBITMQ_USERNAME>[\S]{3,50}):(?P<RABBITMQ_PASSWORD>[\S]{3,50})@(?P<RABBITMQ_HOST>[-.%\w]+)(?::(?P<RABBITMQ_PORT>\d{2,5}))?(?:\/(?P<RABBITMQ_VHOST>[-.%\w\/]+))?

@@ -1,0 +1,2 @@
+BLYNK_CLOUD_HOST	Blynk Cloud Host	(?:(?i:fra1)\.|(?i:lon1)\.|(?i:ny3)\.|(?i:sgp1)\.|(?i:blr1)\.)?(?i:blynk)\.(?i:cloud)
+BLYNK_OAUTH_CLIENT_ID	Blynk OAuth Client ID	(?i:oa2-client-id_)[A-Za-z0-9_\-]{32}

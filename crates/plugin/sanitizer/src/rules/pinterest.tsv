@@ -1,0 +1,2 @@
+PINTEREST_ACCESS_TOKEN	Pinterest Access Token	pina_[A-Za-z0-9_-]{20,200}
+PINTEREST_REFRESH_TOKEN	Pinterest Refresh Token	pinr_[a-zA-Z0-9._-]{20,500}

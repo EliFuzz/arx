@@ -1,0 +1,2 @@
+DATABRICKS_API_TOKEN	Databricks API Token	dapi[a-f0-9]{32}(?:-\d)?
+DATABRICKS_DOMAIN	Databricks Domain	[A-Za-z0-9-]+(?:\.[A-Za-z0-9\-]+)*\.((?i:cloud)\.(?i:databricks)\.(?i:com)|(?i:gcp)\.(?i:databricks)\.(?i:com)|(?i:azurewebsites)\.(?i:net))

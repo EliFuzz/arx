@@ -1,0 +1,1 @@
+HARDCODED_GRADLE_CREDENTIALS	Hardcoded Gradle Credentials	(?i:credentials)\s*\{(?:\s*//.*)*\s*(?:(?i:username)|(?i:password))\s['"]([^'"\s]{1,60})['"](?:\s*//.*)*\s*(?:(?i:username)|(?i:password))\s['"]([^'"\s]{1,60})

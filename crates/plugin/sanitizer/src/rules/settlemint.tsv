@@ -1,0 +1,3 @@
+SETTLEMINT_PERSONAL_ACCESS_TOKEN	SettleMint Personal Access Token	sm_pat_[a-zA-Z0-9]{16}
+SETTLEMINT_APPLICATION_ACCESS_TOKEN	SettleMint Application Access Token	sm_aat_[a-zA-Z0-9]{16}
+SETTLEMINT_SERVICE_ACCESS_TOKEN	SettleMint Service Access Token	sm_sat_[a-zA-Z0-9]{16}

@@ -1,0 +1,1 @@
+X_TWITTER_BEARER_TOKEN	X / Twitter Bearer Token (App-only)	(?i)A{22}[a-zA-Z0-9%]{80,100}

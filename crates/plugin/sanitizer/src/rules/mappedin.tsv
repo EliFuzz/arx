@@ -1,0 +1,2 @@
+MAPPEDIN_API_KEY	Mappedin API Key	mik_[a-zA-Z0-9]{26}
+MAPPEDIN_API_SECRET	Mappedin API Secret	mis_[a-zA-Z0-9]{52}

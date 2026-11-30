@@ -1,0 +1,1 @@
+AZURE_FUNCTION_KEY_IN_URL	Azure Function Key in URL	(?:(?i:https)://[A-Za-z0-9-]+\.(?i:azurewebsites)\.(?i:net)/(?i:api)/)[a-zA-Z0-9_-]+(?:\?(?i:code)=)[a-zA-Z0-9_/+=-]{20,100}

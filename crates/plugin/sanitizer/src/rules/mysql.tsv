@@ -1,0 +1,1 @@
+MYSQL_URI_WITH_CREDENTIALS	Mysql Uri With Credentials	((?i:mysql):\/\/(?:[A-Za-z0-9._%+\-]+):(?:[^\s:@]+)@(?:\[[0-9A-Fa-f:.]+\]|[A-Za-z0-9.-]+)(?::\d{2,5})?(?:\/[^\s"'?:]+)?(?:\?[^\s"']*)?)

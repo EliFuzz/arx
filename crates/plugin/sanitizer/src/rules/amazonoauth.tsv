@@ -1,0 +1,1 @@
+LOGIN_WITH_AMAZON_OAUTH_CLIENT_ID	Login with Amazon OAuth Client ID	amzn1\.application-oa2-client\.[a-f0-9]{20,40}

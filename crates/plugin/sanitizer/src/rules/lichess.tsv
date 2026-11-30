@@ -1,0 +1,1 @@
+LICHESS_PERSONAL_ACCESS_TOKEN	Lichess Personal Access Token	lip_[A-Za-z0-9_]{16,60}

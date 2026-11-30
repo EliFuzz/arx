@@ -1,0 +1,1 @@
+CLICKHOUSE_CLOUD_SECRET_KEY	ClickHouse Cloud Secret Key	4b1d[A-Za-z0-9]{38}

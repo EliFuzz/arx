@@ -1,0 +1,1 @@
+APIFY_API_TOKEN	Apify API Token	apify_api_[A-Za-z0-9]{34,38}

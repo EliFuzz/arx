@@ -1,0 +1,5 @@
+AWS_ACCESS_KEY_ID	AWS Access Key ID	(?:A3T[A-Z0-9]|AKIA|ASIA|ABIA|ACCA)[A-Z2-7]{16}
+AWS_BEDROCK_API_KEY	AWS Bedrock API Key (Long-lived)	ABSK[A-Za-z0-9+/]{109,269}={0,2}
+AWS_BEDROCK_API_KEY	AWS Bedrock API Key (Short-lived)	bedrock-api-key-YmVkcm9jay5hbWF6b25hd3MuY29t[A-Za-z0-9+/]*={0,2}
+AWS_CODECATALYST_GIT_CREDENTIALS	Aws Codecatalyst Git Credentials	https://[^:\s'"]+:[^\s@'"]+@git\.[^/\s'"]*codecatalyst\.aws/[^\s'"]*
+AWS_CODECOMMIT_GIT_CREDENTIALS	Aws Codecommit Git Credentials	https://[^:\s'"]+:[^\s@'"]+@git-codecommit\.[a-zA-Z\-0-9]+\.amazonaws\.com/[^\s'"]+

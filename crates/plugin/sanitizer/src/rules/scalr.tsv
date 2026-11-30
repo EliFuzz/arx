@@ -1,0 +1,1 @@
+SCALR_API_ACCESS_TOKEN	Scalr API Access Token	eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9\.eyJpc3MiOiJ1c2VyIiwianRpIjoiYXQt[A-Za-z0-9_-]{20,40}\.[A-Za-z0-9_-]{43}

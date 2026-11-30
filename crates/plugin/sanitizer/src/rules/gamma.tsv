@@ -1,0 +1,1 @@
+GAMMA_API_KEY	Gamma API Key	sk-gamma-[A-Za-z0-9_-]{8}(?:[A-Za-z0-9_-]{8}){3,7}

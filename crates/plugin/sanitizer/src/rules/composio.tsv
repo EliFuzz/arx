@@ -1,0 +1,2 @@
+COMPOSIO_PROJECT_API_KEY	Composio Project API Key	ak_[A-Za-z0-9_-]{20}
+COMPOSIO_CONSUMER_API_KEY	Composio Consumer API Key	ck_[A-Za-z0-9_-]{20}

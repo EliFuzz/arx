@@ -1,0 +1,1 @@
+JSON_WEB_TOKEN	JSON Web Token (base64url-encoded)	ey[a-zA-Z0-9]{17,}\.ey[a-zA-Z0-9\/\\_-]{17,}\.(?:[a-zA-Z0-9\/\\_-]{10,}={0,2})?

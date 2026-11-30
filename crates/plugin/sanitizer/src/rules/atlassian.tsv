@@ -1,0 +1,2 @@
+ATLASSIAN_API_TOKEN	Atlassian API token	ATAT[A-Za-z0-9_\-=]{100,}
+ATLASSIAN_ADMIN_API_KEY	Atlassian Admin API Key	AT[A-Za-z0-9_\-=]{60,260}

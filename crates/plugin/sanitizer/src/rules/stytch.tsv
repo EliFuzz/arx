@@ -1,0 +1,2 @@
+STYTCH_PROJECT_ID	Stytch Project ID	(?i:project-)(?:(?i:test)|(?i:live))-[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}
+STYTCH_PROJECT_SECRET	Stytch Project Secret	(?i:secret-)(?:(?i:test)|(?i:live))-[A-Za-z0-9_-]{35}=?

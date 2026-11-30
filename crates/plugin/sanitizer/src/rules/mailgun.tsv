@@ -1,0 +1,2 @@
+MAILGUN_PRIMARY_KEY	MailGun Primary Key	(?i)key-[a-f0-9]{32}
+MAILGUN_PUBLIC_KEY	Mailgun Public Key	(?i)pubkey-[a-f0-9]{32}

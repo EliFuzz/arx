@@ -1,0 +1,1 @@
+MIXPANEL_SERVICE_ACCOUNT_USERNAME	Mixpanel Service Account Username	[a-zA-Z0-9_-]+\.[0-9a-f]{6}\.mp-service-account

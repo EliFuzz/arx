@@ -1,0 +1,1 @@
+MONDAY_COM_API_KEY	Monday.com API Key	eyJ[A-Za-z0-9_-]{10,200}\.eyJ[A-Za-z0-9_-]{50,1000}\.[A-Za-z0-9_-]{20,500}

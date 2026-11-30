@@ -1,0 +1,1 @@
+EXOSCALE_API_KEY	Exoscale API Key	EXO[a-zA-Z0-9]{24,30}

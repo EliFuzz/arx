@@ -1,0 +1,3 @@
+ARTIFACTORY_ACCESS_TOKEN	Artifactory Access Token	AKCp[A-Za-z0-9]{68,70}
+ARTIFACTORY_JFROG_URL	Artifactory JFrog URL	[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.(?i:jfrog)\.(?i:io)
+ARTIFACTORY_IDENTITY_REFERENCE_TOKEN	Artifactory Identity Reference Token	cmVmd[A-Za-z0-9]{59}

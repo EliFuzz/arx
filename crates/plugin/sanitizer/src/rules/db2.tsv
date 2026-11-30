@@ -1,0 +1,1 @@
+IBM_DB2_AS400_CREDENTIALS	Ibm Db2 As400 Credentials	(?:(?i:db2)|(?i:as400))(?:.|[\n\r]){0,64}?(?:(?i:password)|(?i:passwd)|(?i:pass)|(?i:pwd))(?:.|[\n\r]){0,16}?[=:"'\s]['"]*([^\s"']{6,128})

@@ -1,0 +1,1 @@
+CLOSE_CRM_API_KEY	Close CRM API Key	(?i:api_)[A-Za-z0-9]{18,26}\.[A-Za-z0-9]{18,26}

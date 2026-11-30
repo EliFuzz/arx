@@ -1,0 +1,1 @@
+BROWSER_USE_API_KEY	Browser Use API Key	bu_[A-Za-z0-9_-]{42,46}

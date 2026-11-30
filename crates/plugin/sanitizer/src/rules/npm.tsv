@@ -1,0 +1,1 @@
+NPM_ACCESS_TOKEN	NPM Access Token (fine-grained)	npm_[a-zA-Z0-9]{36}

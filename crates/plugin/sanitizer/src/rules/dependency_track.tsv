@@ -1,0 +1,1 @@
+DEPENDENCY_TRACK_API_KEY	Dependency-Track API Key	odt_[A-Za-z0-9]{32,255}

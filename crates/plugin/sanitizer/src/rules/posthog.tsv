@@ -1,0 +1,5 @@
+POSTHOG_PERSONAL_API_KEY	PostHog Personal API Key	(?i)phx_[a-zA-Z0-9_\-]{41,49}
+POSTHOG_FEATURE_FLAGS_SECURE_API_KEY	PostHog Feature Flags Secure API Key	phs_[A-Za-z0-9]{44,48}
+POSTHOG_OAUTH_ACCESS_TOKEN	PostHog OAuth Access Token	pha_[A-Za-z0-9]{40,43}
+POSTHOG_OAUTH_REFRESH_TOKEN	PostHog OAuth Refresh Token	phr_[A-Za-z0-9]{40,43}
+POSTHOG_PROJECT_API_KEY	PostHog Project API Key	(?i:phc_)[a-zA-ZA-Z0-9_\-]{41,44}

@@ -1,0 +1,1 @@
+DOCUSIGN_AUTH_HOST	DocuSign Auth Host	(?i:account)(?:-(?i:d))?\.(?i:docusign)\.(?i:com)

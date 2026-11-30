@@ -1,0 +1,2 @@
+BRANCH_IO_LIVE_KEY	Branch.io Live Key	key_live_[a-zA-Z0-9]{16,40}
+BRANCH_IO_TEST_KEY	Branch.io Test Key	key_test_[a-zA-Z0-9]{16,40}

@@ -1,0 +1,2 @@
+STRIPE_PUBLISHABLE_KEY	Stripe Publishable Key	pk_live_[A-Za-z0-9]{24,128}
+STRIPE_SECRET_RESTRICTED_KEY	Stripe Secret / Restricted Key	(?:sk|rk)_(?:test|live|prod)_[a-zA-Z0-9]{10,99}

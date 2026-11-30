@@ -1,0 +1,2 @@
+LOB_API_KEY	Lob API Key	(?i)(live|test)_[a-f0-9]{35}
+LOB_PUBLISHABLE_API_KEY	Lob Publishable API Key	(?i)(test|live)_pub_[a-f0-9]{31}

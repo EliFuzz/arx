@@ -1,0 +1,1 @@
+WORKATO_API_TOKEN	Workato API Token	wrka(?:[a-z]{2})?-eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{16,}\.[A-Za-z0-9_-]{64,}

@@ -1,0 +1,1 @@
+CREDENTIALS_IN_ODBC_CONNECTION_STRING	Credentials In Odbc Connection String	(?:(?i:user)|(?i:user)\ (?i:id)|(?i:userid)|(?i:uid))\s*=\s*([^\s;]{3,100})\s*;[\ \t]*.{0,10}[\ \t]*(?:(?i:password)|(?i:pwd))\s*=\s*([^\t\ ;]{3,100})\s*(?:[;]|$)

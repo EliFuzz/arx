@@ -1,0 +1,3 @@
+ORY_API_KEY	Ory API Key	ory_(?:pat|apikey|wak)_[A-Za-z0-9_-]{24,48}
+ORY_SESSION_TOKEN	Ory Session Token	ory_st_[A-Za-z0-9_-]{24,48}
+ORY_OAUTH2_TOKEN	Ory OAuth2 Token	ory_(?:at|rt|ac)_[A-Za-z0-9_-]{24,48}

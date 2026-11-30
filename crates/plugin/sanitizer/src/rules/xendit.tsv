@@ -1,0 +1,1 @@
+XENDIT_API_KEY	Xendit API Key	xnd_production_[A-Za-z0-9]{56,72}

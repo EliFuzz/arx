@@ -1,0 +1,1 @@
+WARPSTREAM_API_KEY_SECRET	WarpStream API Key Secret	aks_[a-f0-9]{64}

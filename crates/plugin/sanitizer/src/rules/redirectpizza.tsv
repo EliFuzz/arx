@@ -1,0 +1,1 @@
+REDIRECT_PIZZA_API_TOKEN	redirect.pizza API Token	rpa_[A-Za-z0-9]{30}

@@ -1,0 +1,1 @@
+NEO4J_DATABASE_CREDENTIALS	Neo4J Database Credentials	(?i:neo4j)(?:.|[\n\r]){0,128}?(?:(?i:password)|(?i:passwd)|(?i:pwd))(?:.|[\n\r]){0,16}?[=:"'\s]([^\s"']{8,64})

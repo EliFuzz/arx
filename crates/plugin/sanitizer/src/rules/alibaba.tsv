@@ -1,0 +1,3 @@
+ALIBABA_ACCESS_KEY_ID	Alibaba Access Key ID	LTAI[A-Za-z0-9]{17,21}
+ALIBABA_STS_ACCESS_KEY_ID	Alibaba STS Access Key ID	STS\.[A-Za-z0-9]{16,64}
+ALIBABA_STS_SECURITY_TOKEN	Alibaba STS Security Token	(?i:cais)[A-Za-z0-9+/_=-]{20,1024}
