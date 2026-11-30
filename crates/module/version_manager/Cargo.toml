@@ -1,0 +1,19 @@
+[package]
+name = "module-version_manager"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = []
+module-version-manager-go = []
+module-version-manager-jvm = []
+module-version-manager-node = []
+module-version-manager-python = []
+module-version-manager-rust = []
+
+[dependencies]
+utils-io = { path = "../../utils/io" }
+
+anyhow = { version = "1.0.104", features = ["std"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = { version = "1.0.151" }

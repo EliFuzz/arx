@@ -4,6 +4,7 @@
 
 - `sandbox`: `seatbelt` (MacOS), `bubblewrap` (Linux), `mxc` (Windows)
 - `microvm`: `apple container` (MacOS), `firecracker` (Linux), `hyperlight` (Windows)
+- `version_manager`: package version checker
 
 ## Plugins
 

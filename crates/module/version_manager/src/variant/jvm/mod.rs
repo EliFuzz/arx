@@ -1,0 +1,3 @@
+mod definition;
+
+pub use definition::{VERSION_MANAGER_GRADLE, VERSION_MANAGER_MAVEN, VERSION_MANAGER_SCALA};

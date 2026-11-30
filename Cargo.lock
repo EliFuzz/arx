@@ -780,6 +780,7 @@ name = "module"
 version = "0.1.0"
 dependencies = [
  "module-sandbox",
+ "module-version_manager",
 ]
 
 [[package]]
@@ -804,6 +805,16 @@ dependencies = [
  "subtle",
  "tokio",
  "tower-service",
+ "utils-io",
+]
+
+[[package]]
+name = "module-version_manager"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "serde",
+ "serde_json",
  "utils-io",
 ]
 

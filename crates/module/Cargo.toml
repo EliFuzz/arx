@@ -9,6 +9,8 @@ workspace = true
 [features]
 default = []
 module-sandbox = ["dep:module-sandbox"]
+module-version_manager = ["dep:module-version_manager"]
 
 [dependencies]
 module-sandbox = { path = "sandbox", optional = true }
+module-version_manager = { path = "version_manager", optional = true }
