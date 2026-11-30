@@ -9,6 +9,5 @@
 ## Plugins
 
 - `loc`: count lines in a file
-- `provider`: AI provider's hooks
 - `sanitizer`: sanitize input data
 - `spell_checker`: spell checker for code and text

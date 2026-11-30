@@ -11,8 +11,10 @@ default = []
 utils-io = ["dep:utils-io"]
 utils-matcher = ["dep:utils-matcher"]
 utils-module = ["dep:utils-module"]
+utils-ai_provider = ["dep:utils-ai_provider"]
 
 [dependencies]
 utils-io = { path = "io", optional = true }
 utils-matcher = { path = "matcher", optional = true }
 utils-module = { path = "module", optional = true }
+utils-ai_provider = { path = "ai_provider", optional = true }

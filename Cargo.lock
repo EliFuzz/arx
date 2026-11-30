@@ -993,7 +993,6 @@ name = "plugin"
 version = "0.1.0"
 dependencies = [
  "plugin-loc",
- "plugin-provider",
  "plugin-sanitizer",
  "plugin-spell_checker",
 ]
@@ -1001,17 +1000,6 @@ dependencies = [
 [[package]]
 name = "plugin-loc"
 version = "0.1.0"
-
-[[package]]
-name = "plugin-provider"
-version = "0.1.0"
-dependencies = [
- "anyhow",
- "phf",
- "regex",
- "serde",
- "serde_json",
-]
 
 [[package]]
 name = "plugin-sanitizer"
@@ -1627,9 +1615,21 @@ checksum = "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1"
 name = "utils"
 version = "0.1.0"
 dependencies = [
+ "utils-ai_provider",
  "utils-io",
  "utils-matcher",
  "utils-module",
+]
+
+[[package]]
+name = "utils-ai_provider"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "phf",
+ "regex",
+ "serde",
+ "serde_json",
 ]
 
 [[package]]
