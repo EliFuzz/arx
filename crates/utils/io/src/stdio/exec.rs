@@ -7,8 +7,8 @@ use tokio::process::Command;
 
 #[derive(Debug, Default)]
 pub struct ProcessOutput {
-    pub stdout: String,
-    pub stderr: String,
+    pub success: bool,
+    pub message: String,
 }
 
 pub async fn process_run<C, I, S>(
@@ -31,8 +31,11 @@ where
         .output()
         .await
         .with_context(|| format!("io error running {}", cmd.to_string_lossy()))?;
+    let status = out.status.success();
     Ok(ProcessOutput {
-        stdout: String::from_utf8_lossy(&out.stdout).into_owned(),
-        stderr: String::from_utf8_lossy(&out.stderr).into_owned(),
+        success: out.status.success(),
+        message: String::from_utf8_lossy(if status { &out.stdout } else { &out.stderr })
+            .into_owned()
+            .trim().to_owned(),
     })
 }

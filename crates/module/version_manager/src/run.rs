@@ -30,14 +30,7 @@ pub async fn manage_versions(path: PathBuf, fix: bool) -> Result<Option<VersionM
     };
     let out = process_run(manager.cmd, args.iter().copied(), Some(work_dir)).await?;
     let mut issues = Vec::new();
-    let stdout = out.stdout.trim();
-    if !stdout.is_empty() {
-        issues.extend((manager.parse)(stdout)?);
-    }
-    let stderr = out.stderr.trim();
-    if !stderr.is_empty() {
-        issues.extend((manager.parse)(stderr)?);
-    }
+    issues.extend((manager.parse)(out.message.as_str())?);
     if issues.is_empty() {
         return Ok(None);
     }
