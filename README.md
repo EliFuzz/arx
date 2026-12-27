@@ -8,6 +8,8 @@
 
 ## Plugins
 
+- `asr`: automatic speech recognition
 - `loc`: count lines in a file
 - `sanitizer`: sanitize input data
 - `spell_checker`: spell checker for code and text
+- `tts`: text to speech
