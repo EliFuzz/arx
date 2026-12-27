@@ -8,6 +8,7 @@ workspace = true
 
 [features]
 default = []
+plugin-asr = ["dep:plugin-asr"]
 plugin-cls = ["dep:plugin-cls"]
 plugin-loc = ["dep:plugin-loc"]
 plugin-sanitizer = ["dep:plugin-sanitizer"]
@@ -16,6 +17,7 @@ plugin-tts = ["dep:plugin-tts"]
 plugin-vla = ["dep:plugin-vla"]
 
 [dependencies]
+plugin-asr = { path = "asr", optional = true }
 plugin-cls = { path = "cls", optional = true }
 plugin-loc = { path = "loc", optional = true }
 plugin-sanitizer = { path = "sanitizer", optional = true }

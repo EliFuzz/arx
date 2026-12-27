@@ -1,3 +1,6 @@
+#[cfg(feature = "plugin-asr")]
+pub use plugin_asr;
+
 #[cfg(feature = "plugin-cls")]
 pub use plugin_cls;
 
