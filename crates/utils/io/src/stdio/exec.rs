@@ -36,6 +36,7 @@ where
         success: out.status.success(),
         message: String::from_utf8_lossy(if status { &out.stdout } else { &out.stderr })
             .into_owned()
-            .trim().to_owned(),
+            .trim()
+            .to_owned(),
     })
 }

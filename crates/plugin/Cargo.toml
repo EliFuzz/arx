@@ -8,11 +8,15 @@ workspace = true
 
 [features]
 default = []
+plugin-cls = ["dep:plugin-cls"]
 plugin-loc = ["dep:plugin-loc"]
 plugin-sanitizer = ["dep:plugin-sanitizer"]
 plugin-spell_checker = ["dep:plugin-spell_checker"]
+plugin-vla = ["dep:plugin-vla"]
 
 [dependencies]
+plugin-cls = { path = "cls", optional = true }
 plugin-loc = { path = "loc", optional = true }
 plugin-sanitizer = { path = "sanitizer", optional = true }
 plugin-spell_checker = { path = "spell_checker", optional = true }
+plugin-vla = { path = "vla", optional = true }

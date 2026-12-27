@@ -1,3 +1,6 @@
+#[cfg(feature = "plugin-cls")]
+pub use plugin_cls;
+
 #[cfg(feature = "plugin-loc")]
 pub use plugin_loc;
 
@@ -6,3 +9,6 @@ pub use plugin_sanitizer;
 
 #[cfg(feature = "plugin-spell_checker")]
 pub use plugin_spell_checker;
+
+#[cfg(feature = "plugin-vla")]
+pub use plugin_vla;

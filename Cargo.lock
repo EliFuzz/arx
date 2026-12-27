@@ -992,10 +992,16 @@ checksum = "f6b464fbc74e149a392436b17d523f769e057cb6877f6a5c4618bc6f11800548"
 name = "plugin"
 version = "0.1.0"
 dependencies = [
+ "plugin-cls",
  "plugin-loc",
  "plugin-sanitizer",
  "plugin-spell_checker",
+ "plugin-vla",
 ]
+
+[[package]]
+name = "plugin-cls"
+version = "0.1.0"
 
 [[package]]
 name = "plugin-loc"
@@ -1025,6 +1031,10 @@ dependencies = [
  "utils-matcher",
  "winnow",
 ]
+
+[[package]]
+name = "plugin-vla"
+version = "0.1.0"
 
 [[package]]
 name = "portable-atomic"
@@ -1630,6 +1640,7 @@ dependencies = [
  "regex",
  "serde",
  "serde_json",
+ "utils-io",
 ]
 
 [[package]]
