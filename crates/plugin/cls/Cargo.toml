@@ -8,3 +8,7 @@ workspace = true
 
 [features]
 default = []
+
+[dependencies]
+serde = { version = "1.0.229", default-features = false, features = ["alloc", "derive"] }
+serde_json = { version = "1.0.151", default-features = false, features = ["alloc"] }
