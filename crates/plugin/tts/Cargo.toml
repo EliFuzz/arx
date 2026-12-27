@@ -1,0 +1,57 @@
+[package]
+name = "plugin-tts"
+version = "0.1.0"
+edition = "2024"
+
+[lints]
+workspace = true
+
+[features]
+default = []
+plugin-tts_paradee = [
+  "dep:serde_json",
+  "dep:text-processing-rs",
+  "dep:unicode-general-category",
+  "dep:unicode-normalization",
+  "dep:objc2",
+  "dep:objc2-foundation",
+  "dep:objc2-core-ml",
+  "dep:block2",
+  "dep:ort",
+]
+plugin-tts_neutts = ["dep:cmake", "dep:serde_json"]
+
+[build-dependencies]
+cmake = { version = "0.1.58", optional = true }
+
+[dependencies]
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = { version = "1.0.149", optional = true }
+text-processing-rs = { version = "0.3.6", features = [
+  "fst-engine",
+], optional = true }
+unicode-general-category = { version = "1.1.0", optional = true }
+unicode-normalization = { version = "0.1", default-features = false, optional = true }
+
+[target.'cfg(not(target_os = "macos"))'.dependencies]
+ort = { version = "=2.0.0-rc.15", optional = true }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+block2 = { version = "0.6.2", optional = true }
+objc2 = { version = "0.6.4", optional = true }
+objc2-foundation = { version = "0.3.2", default-features = false, features = [
+  "NSArray",
+  "NSDictionary",
+  "NSString",
+  "NSURL",
+  "NSValue",
+], optional = true }
+objc2-core-ml = { version = "0.3.2", default-features = false, features = [
+  "block2",
+  "MLDictionaryFeatureProvider",
+  "MLFeatureProvider",
+  "MLFeatureValue",
+  "MLModel",
+  "MLModelConfiguration",
+  "MLMultiArray",
+], optional = true }

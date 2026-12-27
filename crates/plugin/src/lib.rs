@@ -10,5 +10,8 @@ pub use plugin_sanitizer;
 #[cfg(feature = "plugin-spell_checker")]
 pub use plugin_spell_checker;
 
+#[cfg(feature = "plugin-tts")]
+pub use plugin_tts;
+
 #[cfg(feature = "plugin-vla")]
 pub use plugin_vla;
