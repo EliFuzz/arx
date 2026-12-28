@@ -53,7 +53,9 @@ impl PhononNanoRuntime {
         let pointer = self.allocate_audio.call(&mut self.store, u32::try_from(audio.len())?)?;
         let destination =
             buffer(self.memory.data_mut(&mut self.store), pointer, size_of_val(audio))?;
-        for (bytes, sample) in destination.chunks_exact_mut(size_of::<f32>()).zip(audio) {
+        for (bytes, sample) in
+            destination.as_chunks_mut::<{ size_of::<f32>() }>().0.iter_mut().zip(audio)
+        {
             bytes.copy_from_slice(&sample.to_le_bytes());
         }
 
