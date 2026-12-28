@@ -44,10 +44,9 @@ objc2-core-ml = { version = "0.3.2", default-features = false, features = [
 
 [target.'cfg(not(target_os = "macos"))'.dependencies]
 ort = { version = "=2.0.0-rc.15", default-features = false, features = [
-  "download-binaries",
+  "load-dynamic",
   "std",
-  "tls-native",
-] }
+], optional = true }
 wasmtime = { version = "36.0.7", default-features = false, features = [
   "cranelift",
   "runtime",
