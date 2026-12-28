@@ -13,6 +13,8 @@ fn main() -> Result<(), Box<dyn Error>> {
         let destination = Config::new("src/tts/engine/neutts/native")
             .define("NEUTTS_CHINESE", "OFF")
             .define("NEUTTS_JAPANESE", "OFF")
+            .define("CMAKE_STATIC_LIBRARY_PREFIX_C", "lib")
+            .define("CMAKE_STATIC_LIBRARY_PREFIX_CXX", "lib")
             .build_target("neutts")
             .build();
         let msvc = var("CARGO_CFG_TARGET_ENV")? == "msvc";
