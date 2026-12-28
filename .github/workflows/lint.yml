@@ -81,6 +81,9 @@ jobs:
 
       - uses: Swatinem/rust-cache@v2
 
+      - name: Install cargo-machete
+        run: cargo install cargo-machete --locked
+
       - name: Clean
         run: make clean
 
