@@ -1,0 +1,60 @@
+[package]
+name = "module-hydrator"
+version = "0.1.0"
+edition = "2024"
+
+[lints]
+workspace = true
+
+[features]
+default = []
+
+[dependencies]
+blitz-dom = { package = "ps-blitz-dom", version = "=0.6.5", default-features = false }
+blitz-script = { package = "ps-blitz-script", version = "=0.6.5", default-features = false, features = [
+  "intl",
+] }
+blitz-traits = { package = "ps-blitz-traits", version = "=0.6.5", default-features = false }
+tokio = { version = "=1", default-features = false, features = [
+  "rt-multi-thread",
+  "sync",
+  "time",
+  "net",
+  "macros",
+  "io-util",
+] }
+futures-util = { version = "=0.3", default-features = false, features = [
+  "std",
+] }
+encoding_rs = { version = "=0.8" }
+html5ever = { version = "=0.40.1", default-features = false }
+url = { version = "=2.5" }
+phf = { version = "=0.14", default-features = false }
+serde_json = { version = "=1" }
+serde = { version = "=1", features = ["derive"] }
+anyhow = { version = "=1.0.104" }
+htmd = { version = "=0.5.5" }
+boring2 = { version = "4.15", features = [
+  "pq-experimental",
+  "cert-compression",
+] }
+tokio-boring2 = { version = "4.15" }
+boring-sys2 = { version = "4.15" }
+foreign-types = { version = "0.5" }
+rand = { version = "0.10" }
+rustls-native-certs = { version = "0.8.5" }
+http = { version = "1" }
+http2 = { version = "0.5", features = ["unstable"] }
+bytes = { version = "1" }
+httparse = { version = "1" }
+flate2 = { version = "1", default-features = false, features = ["zlib-rs"] }
+brotli = { version = "8" }
+zstd = { version = "0.13", default-features = false }
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+base64 = { version = "0.23" }
+percent-encoding = { version = "2" }
+psl = { version = "2" }
+tokio-util = { version = "0.7", default-features = false, features = ["rt"] }
+
+[build-dependencies]
+phf_codegen = { version = "0.14" }
