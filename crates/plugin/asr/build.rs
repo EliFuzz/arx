@@ -15,9 +15,7 @@ fn main() -> Result<(), Box<dyn Error>> {
             let url = format!(
                 "https://huggingface.co/Cactus-Compute/cactus/resolve/main/releases/4.2.2/{os}-{arch}/libcactus.a"
             );
-            let status = Command::new("curl")
-                .args(["-fL", "--create-dirs", "-o", &library, &url])
-                .status()?;
+            Command::new("curl").args(["-fL", "--create-dirs", "-o", &library, &url]).status()?;
         }
         println!("cargo:rerun-if-changed=vendor/cactus/libneedle.a");
         println!("cargo:rustc-link-search=native={library_dir}");
