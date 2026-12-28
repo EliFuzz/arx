@@ -14,10 +14,5 @@ fn is_symlink_outside_boundary(original: &Path, resolved: &Path) -> bool {
         return false;
     }
     let original = original.to_string_lossy();
-    if (original.starts_with("/tmp/") || original.starts_with("/var/"))
-        && resolved == Path::new(&format!("/private{original}"))
-    {
-        return false;
-    }
-    true
+    !((original.starts_with("/tmp/") || original.starts_with("/var/")) && resolved == Path::new(&format!("/private{original}")))
 }

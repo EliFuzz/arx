@@ -1826,7 +1826,6 @@ dependencies = [
  "bstr",
  "itertools 0.15.0",
  "serde",
- "serde_json",
  "simdutf8",
  "unicase",
  "unicode-ident",
@@ -2746,7 +2745,6 @@ dependencies = [
  "regex",
  "serde",
  "serde_json",
- "utils-io",
 ]
 
 [[package]]
