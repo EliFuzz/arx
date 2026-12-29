@@ -1,4 +1,5 @@
 pub mod contract;
+mod engine;
 
 pub use contract::{
     SystemOneAnswer, SystemOneChoiceAnswer, SystemOneChoiceQuestion, SystemOneConfidence,
@@ -7,3 +8,5 @@ pub use contract::{
     SystemOneRequest, SystemOneResponse, SystemOneScoreAnswer, SystemOneScoreQuestion,
     SystemOneUsage,
 };
+
+pub use engine::engine::{Cls, ClsEngine};

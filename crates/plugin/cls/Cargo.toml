@@ -8,7 +8,28 @@ workspace = true
 
 [features]
 default = []
+plugin-cls_opendecider = ["dep:mlx-rs", "dep:ort", "dep:tokenizers"]
 
 [dependencies]
-serde = { version = "1.0.229", default-features = false, features = ["alloc", "derive"] }
-serde_json = { version = "1.0.151", default-features = false, features = ["alloc"] }
+serde = { version = "1.0.229", default-features = false, features = [
+  "alloc",
+  "derive",
+] }
+serde_json = { version = "1.0.151", default-features = false, features = [
+  "alloc",
+] }
+tokenizers = { version = "0.22", default-features = false, features = [
+  "onig",
+], optional = true }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+mlx-rs = { version = "0.34.0", features = [
+  "metal",
+  "accelerate",
+], optional = true }
+
+[target.'cfg(not(target_os = "macos"))'.dependencies]
+ort = { version = "=2.0.0-rc.15", default-features = false, features = [
+  "load-dynamic",
+  "std",
+], optional = true }
